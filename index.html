@@ -516,6 +516,43 @@ body{overflow-x:clip}
   .note{position:static;display:inline-block;max-width:100%;margin:0 0 16px;transform:rotate(-2deg)}
   .announce{padding:.5rem 12px;gap:6px 12px;font-size:.85rem}
 }
+
+/* ===== v18: share files + save notes ===== */
+.share-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px);align-items:start}
+.scard{background:var(--surface);padding:clamp(20px,3vw,32px);border-top:6px solid var(--c);border-radius:2px 24px 2px 24px;box-shadow:0 22px 30px -24px rgba(6,11,46,.45)}
+.scard h3{margin-bottom:6px}
+.scard>p{margin:0 0 18px;color:var(--muted)}
+.drop{position:relative;display:grid;place-items:center;align-content:center;gap:6px;min-height:200px;padding:24px;border:2px dashed var(--accent);border-radius:4px 24px 4px 24px;text-align:center;cursor:pointer;transition:background .2s,transform .2s}
+.drop:hover,.drop:focus-within{background:rgba(229,23,123,.07)}
+.drop.over{background:rgba(229,23,123,.14);border-style:solid;transform:scale(1.015)}
+.drop input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.drop svg{width:44px;height:44px;fill:none;stroke:var(--accent);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.drop b{font:700 1.25rem/1.2 var(--display)}
+.drop span{color:var(--muted);font-size:.95rem}
+.flist,.nlist{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px}
+.item{display:flex;align-items:center;gap:12px;padding:.7rem .9rem;border:1px solid var(--line);border-radius:3px;background:var(--bg)}
+.item .nm{flex:1;min-width:0;overflow-wrap:anywhere;font-weight:500}
+.item small{display:block;color:var(--muted);font-weight:400}
+.item .nt{flex:1;min-width:0}
+.item .nt b{display:block;overflow-wrap:anywhere}
+.item .nt p{margin:2px 0 0;color:var(--muted);font-size:.95rem;white-space:pre-wrap;overflow-wrap:anywhere;max-height:4.8em;overflow:hidden}
+.item .nt small{display:block;margin-top:4px;color:var(--muted)}
+.acts{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end}
+.mbtn{min-height:40px;padding:.45rem .8rem;border:1px solid var(--line);border-radius:3px;background:var(--surface);color:var(--text);font:600 .88rem/1 var(--body);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.mbtn:hover{background:var(--bg-alt)}
+.mbtn.del:hover{background:#E5177B;border-color:#E5177B;color:#fff}
+.smsg{min-height:1.4em;margin:12px 0 0;font-size:.92rem;color:var(--muted)}
+.smsg.err{color:var(--accent)}
+.empty{padding:.9rem;border:1px dashed var(--line);border-radius:3px;color:var(--muted);font-size:.95rem;text-align:center}
+.nform{display:grid;gap:12px}
+.nform label{display:grid;gap:6px;font-size:.92rem;color:var(--muted)}
+.nform input,.nform textarea{width:100%;padding:.8rem .9rem;border:1px solid var(--line);border-radius:3px;background:var(--bg);color:var(--text);font:400 1rem/1.4 var(--body)}
+.nform textarea{min-height:150px;resize:vertical}
+.nform .row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.keep{margin:18px 0 0;font-size:.92rem;color:var(--muted)}
+.keep a{color:var(--brand)}
+@media (max-width:900px){.share-grid{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:520px){.item{flex-wrap:wrap}.acts{width:100%;justify-content:flex-start}}
 </style>
 </head>
 <body>
@@ -558,6 +595,7 @@ body{overflow-x:clip}
       <a href="#work">Work</a>
       <a href="#services">Services</a>
       <a href="#packages">Packages</a>
+      <a href="#share">Share</a>
       <a href="#contact">Contact</a>
       <button class="theme" type="button" id="starBtn" aria-pressed="true" aria-label="Turn the background stars on or off"><span aria-hidden="true">&#x2728;</span></button>
       <button class="theme" type="button" id="themeBtn" aria-label="Switch between light and dark theme"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
@@ -565,7 +603,7 @@ body{overflow-x:clip}
     </nav>
   </div>
   <nav class="subnav" aria-label="Sections">
-    <a href="#landscape">Landscape</a><a href="#work">Work</a><a href="#services">Services</a><a href="#why">Why us</a><a href="#packages">Packages</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+    <a href="#landscape">Landscape</a><a href="#work">Work</a><a href="#services">Services</a><a href="#why">Why us</a><a href="#packages">Packages</a><a href="#share">Share</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
   </nav>
 </header>
 
@@ -941,6 +979,45 @@ body{overflow-x:clip}
   </div>
 </section>
 
+<section class="sec" id="share" style="padding-top:clamp(30px,5vw,60px)">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Share and save</h2>
+      <p>Drop in your logo, photos or any file, and jot down notes about your project. Everything is kept in your own browser, so it is still here when you come back.</p>
+    </div>
+    <div class="share-grid">
+      <div class="scard" style="--c:#E5177B">
+        <h3>Drop your files</h3>
+        <p>Drag files onto the box, or tap it to choose. Up to 50 MB each.</p>
+        <label class="drop" id="drop">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>
+          <b>Drag and drop files here</b>
+          <span>or tap to browse</span>
+          <input type="file" id="fileIn" multiple aria-label="Choose files to add">
+        </label>
+        <p class="smsg" id="fileMsg" role="status" aria-live="polite"></p>
+        <ul class="flist" id="fileList"></ul>
+      </div>
+
+      <div class="scard" style="--c:#FFD21F">
+        <h3>Write and save a note</h3>
+        <p>Type anything, then press Save. Your notes stay on this device.</p>
+        <div class="nform">
+          <label>Title (optional)<input type="text" id="noteTitle" maxlength="80" placeholder="e.g. Logo ideas"></label>
+          <label>Your note<textarea id="noteText" placeholder="Write here. Your draft is kept automatically."></textarea></label>
+          <div class="row">
+            <button class="btn btn-hot" type="button" id="noteSave"><span>Save note</span></button>
+            <button class="btn btn-ghost btn-sm" type="button" id="noteClear"><span>Clear</span></button>
+          </div>
+        </div>
+        <p class="smsg" id="noteMsg" role="status" aria-live="polite"></p>
+        <ul class="nlist" id="noteList"></ul>
+      </div>
+    </div>
+    <p class="keep">Want me to have a file? Send it to me on <a href="https://wa.me/923012292471?text=Hi%20Fazal%2C%20I%27d%20like%20to%20send%20you%20my%20files." target="_blank" rel="noopener">WhatsApp</a>.</p>
+  </div>
+</section>
+
 <section class="sec" id="faq" style="padding-top:clamp(30px,5vw,60px)">
   <div class="wrap">
     <div class="sec-head"><h2>Questions before you hire</h2></div>
@@ -987,7 +1064,7 @@ body{overflow-x:clip}
       <div><dt>Follow /brandcraft.design</dt><dd><a href="https://www.instagram.com/brandcraft.design" target="_blank" rel="noopener">Instagram</a> and <a href="https://www.facebook.com/brandcraft.design" target="_blank" rel="noopener">Facebook</a></dd></div>
     </dl>
     <p class="foot">BrandCraft by Fazal. &copy; 2026 BrandCraft by Fazal. Designing brands, creating impact.</p>
-    <nav class="foot-nav" aria-label="Footer"><a href="#landscape">Landscape posters</a><a href="#work">Work</a><a href="#services">Services</a><a href="#packages">Packages</a><a href="#faq">Questions</a></nav>
+    <nav class="foot-nav" aria-label="Footer"><a href="#landscape">Landscape posters</a><a href="#work">Work</a><a href="#services">Services</a><a href="#packages">Packages</a><a href="#share">Share</a><a href="#faq">Questions</a></nav>
     <a class="btn btn-line btn-sm top-link" href="#top"><span>Back to top</span></a>
   </div>
 </footer>
@@ -1278,6 +1355,180 @@ body{overflow-x:clip}
     document.getElementById('lbClose').addEventListener('click', function () { dlg.close(); });
     dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
   }
+})();
+</script>
+
+<script>
+/* Share files + saved notes. Files go in IndexedDB, notes in localStorage; both stay in this browser only. */
+(function () {
+  var MAX = 50 * 1024 * 1024;
+  var drop = document.getElementById('drop');
+  if (!drop) return;
+  var fileIn = document.getElementById('fileIn'), fileList = document.getElementById('fileList'), fileMsg = document.getElementById('fileMsg');
+  var tTitle = document.getElementById('noteTitle'), tText = document.getElementById('noteText'), noteList = document.getElementById('noteList'), noteMsg = document.getElementById('noteMsg');
+  var dbp = null;
+
+  function say(el, text, err) { el.textContent = text; el.className = 'smsg' + (err ? ' err' : ''); }
+  function size(n) {
+    if (n < 1024) return n + ' B';
+    if (n < 1048576) return (n / 1024).toFixed(1) + ' KB';
+    return (n / 1048576).toFixed(1) + ' MB';
+  }
+  function when(t) { try { return new Date(t).toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' }); } catch (e) { return ''; } }
+  function btn(label, cls, fn) {
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'mbtn' + (cls ? ' ' + cls : ''); b.textContent = label;
+    b.addEventListener('click', fn); return b;
+  }
+  function emptyLi(text) { var li = document.createElement('li'); li.className = 'empty'; li.textContent = text; return li; }
+
+  /* ---------- Files (IndexedDB) ---------- */
+  function openDb() {
+    if (dbp) return dbp;
+    dbp = new Promise(function (res, rej) {
+      if (!window.indexedDB) { rej(new Error('no idb')); return; }
+      var r = indexedDB.open('brandcraft-share', 1);
+      r.onupgradeneeded = function () { r.result.createObjectStore('files', { keyPath: 'id' }); };
+      r.onsuccess = function () { res(r.result); };
+      r.onerror = function () { rej(r.error); };
+    });
+    return dbp;
+  }
+  function store(mode, fn) {
+    return openDb().then(function (db) {
+      return new Promise(function (res, rej) {
+        var t = db.transaction('files', mode), s = t.objectStore('files'), out = fn(s);
+        t.oncomplete = function () { res(out && out.result); };
+        t.onerror = t.onabort = function () { rej(t.error); };
+      });
+    });
+  }
+  function listFiles() { return store('readonly', function (s) { return s.getAll(); }); }
+
+  function renderFiles() {
+    listFiles().then(function (files) {
+      files.sort(function (a, b) { return b.added - a.added; });
+      fileList.textContent = '';
+      if (!files.length) { fileList.appendChild(emptyLi('No files yet.')); return; }
+      files.forEach(function (f) {
+        var li = document.createElement('li'); li.className = 'item';
+        var nm = document.createElement('div'); nm.className = 'nm';
+        nm.appendChild(document.createTextNode(f.name));
+        var sm = document.createElement('small'); sm.textContent = size(f.size) + ' \u00B7 ' + when(f.added);
+        nm.appendChild(sm);
+        var acts = document.createElement('div'); acts.className = 'acts';
+        acts.appendChild(btn('Download', '', function () {
+          var url = URL.createObjectURL(f.blob), a = document.createElement('a');
+          a.href = url; a.download = f.name; document.body.appendChild(a); a.click(); a.remove();
+          setTimeout(function () { URL.revokeObjectURL(url); }, 4000);
+        }));
+        acts.appendChild(btn('Delete', 'del', function () {
+          store('readwrite', function (s) { return s.delete(f.id); }).then(function () { say(fileMsg, 'Deleted ' + f.name + '.'); renderFiles(); });
+        }));
+        li.appendChild(nm); li.appendChild(acts); fileList.appendChild(li);
+      });
+    }).catch(function () {
+      fileList.textContent = '';
+      say(fileMsg, 'Saving files is not available in this browser (private mode can block it).', true);
+    });
+  }
+
+  function addFiles(list) {
+    var files = Array.prototype.slice.call(list || []);
+    if (!files.length) return;
+    var ok = 0, big = 0;
+    var jobs = files.map(function (f) {
+      if (f.size > MAX) { big++; return Promise.resolve(); }
+      var rec = { id: Date.now() + '-' + Math.random().toString(36).slice(2, 8), name: f.name, size: f.size, type: f.type, added: Date.now(), blob: f };
+      return store('readwrite', function (s) { return s.put(rec); }).then(function () { ok++; });
+    });
+    Promise.all(jobs).then(function () {
+      var m = ok ? 'Added ' + ok + (ok === 1 ? ' file.' : ' files.') : '';
+      if (big) m += (m ? ' ' : '') + big + (big === 1 ? ' file was' : ' files were') + ' over 50 MB and skipped.';
+      say(fileMsg, m, !ok && big > 0);
+      renderFiles();
+    }).catch(function () {
+      say(fileMsg, 'Could not save the files. Your browser may be out of space or blocking storage.', true);
+    });
+  }
+
+  ['dragenter', 'dragover'].forEach(function (ev) {
+    drop.addEventListener(ev, function (e) { e.preventDefault(); drop.classList.add('over'); });
+  });
+  ['dragleave', 'drop'].forEach(function (ev) {
+    drop.addEventListener(ev, function (e) { e.preventDefault(); drop.classList.remove('over'); });
+  });
+  drop.addEventListener('drop', function (e) { addFiles(e.dataTransfer && e.dataTransfer.files); });
+  fileIn.addEventListener('change', function () { addFiles(fileIn.files); fileIn.value = ''; });
+  /* A file dropped just outside the box should not make the browser open it and leave the page */
+  window.addEventListener('dragover', function (e) { if (e.dataTransfer && Array.prototype.indexOf.call(e.dataTransfer.types || [], 'Files') > -1) e.preventDefault(); });
+  window.addEventListener('drop', function (e) { if (e.dataTransfer && Array.prototype.indexOf.call(e.dataTransfer.types || [], 'Files') > -1) e.preventDefault(); });
+
+  /* ---------- Notes (localStorage) ---------- */
+  var NK = 'brandcraft-notes', DK = 'brandcraft-draft', editing = null;
+  function loadNotes() { try { return JSON.parse(localStorage.getItem(NK)) || []; } catch (e) { return []; } }
+  function saveNotes(n) { try { localStorage.setItem(NK, JSON.stringify(n)); return true; } catch (e) { return false; } }
+
+  function renderNotes() {
+    var notes = loadNotes();
+    noteList.textContent = '';
+    if (!notes.length) { noteList.appendChild(emptyLi('No saved notes yet.')); return; }
+    notes.sort(function (a, b) { return b.t - a.t; });
+    notes.forEach(function (n) {
+      var li = document.createElement('li'); li.className = 'item';
+      var nt = document.createElement('div'); nt.className = 'nt';
+      var b = document.createElement('b'); b.textContent = n.title || 'Untitled note';
+      var p = document.createElement('p'); p.textContent = n.text;
+      var sm = document.createElement('small'); sm.textContent = when(n.t);
+      nt.appendChild(b); nt.appendChild(p); nt.appendChild(sm);
+      var acts = document.createElement('div'); acts.className = 'acts';
+      acts.appendChild(btn('Edit', '', function () {
+        tTitle.value = n.title || ''; tText.value = n.text; editing = n.id;
+        say(noteMsg, 'Editing. Press Save note to update it.'); tText.focus();
+      }));
+      acts.appendChild(btn('Copy', '', function () {
+        if (navigator.clipboard) navigator.clipboard.writeText(n.text).then(function () { say(noteMsg, 'Copied.'); }, function () { say(noteMsg, 'Could not copy.', true); });
+      }));
+      acts.appendChild(btn('Delete', 'del', function () {
+        saveNotes(loadNotes().filter(function (x) { return x.id !== n.id; }));
+        if (editing === n.id) editing = null;
+        say(noteMsg, 'Note deleted.'); renderNotes();
+      }));
+      li.appendChild(nt); li.appendChild(acts); noteList.appendChild(li);
+    });
+  }
+
+  document.getElementById('noteSave').addEventListener('click', function () {
+    var text = tText.value.trim(), title = tTitle.value.trim();
+    if (!text) { say(noteMsg, 'Write something first.', true); tText.focus(); return; }
+    var notes = loadNotes(), i;
+    if (editing && (i = notes.findIndex(function (x) { return x.id === editing; })) > -1) {
+      notes[i].title = title; notes[i].text = text; notes[i].t = Date.now();
+    } else {
+      notes.push({ id: Date.now() + '-' + Math.random().toString(36).slice(2, 6), title: title, text: text, t: Date.now() });
+    }
+    if (!saveNotes(notes)) { say(noteMsg, 'Could not save. Your browser may be blocking storage.', true); return; }
+    editing = null; tTitle.value = ''; tText.value = '';
+    try { localStorage.removeItem(DK); } catch (e) {}
+    say(noteMsg, 'Saved.'); renderNotes();
+  });
+  document.getElementById('noteClear').addEventListener('click', function () {
+    tTitle.value = ''; tText.value = ''; editing = null;
+    try { localStorage.removeItem(DK); } catch (e) {}
+    say(noteMsg, '');
+  });
+
+  /* Keep the unsaved draft so a refresh does not lose it */
+  try {
+    var d = JSON.parse(localStorage.getItem(DK) || 'null');
+    if (d) { tTitle.value = d.title || ''; tText.value = d.text || ''; }
+  } catch (e) {}
+  function keepDraft() {
+    try { localStorage.setItem(DK, JSON.stringify({ title: tTitle.value, text: tText.value })); } catch (e) {}
+  }
+  tTitle.addEventListener('input', keepDraft); tText.addEventListener('input', keepDraft);
+
+  renderFiles(); renderNotes();
 })();
 </script>
 </body>
