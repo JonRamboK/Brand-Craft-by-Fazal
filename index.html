@@ -1,565 +1,25 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>BrandCraft by Fazal | Brand, UI/UX and web design</title>
-<meta name="description" content="Fazal UI Rehman designs logos, brand identities, websites and social media visuals. See selected work and get a quote.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-10 -14 102 86'%3E%3Crect x='-10' y='-14' width='102' height='86' rx='14' fill='%23060B2E'/%3E%3Cpath fill='%230A3CE6' d='M2 4H14V52H2Z M14 27 34 4H49L26 31Z M20 33 49 52H34L14 40Z'/%3E%3Cpath fill='%23fff' d='M54 4H80V15H66V23H77V33H66V52H54Z'/%3E%3Cpath stroke='%23E5177B' stroke-width='3' fill='none' stroke-linecap='round' d='M0 57 63 1'/%3E%3C/svg%3E">
-<meta name="theme-color" content="#060B2E">
-<meta property="og:title" content="BrandCraft by Fazal | Brand, UI/UX and web design">
-<meta property="og:description" content="Logos, brand identities, websites and posters by Fazal UI Rehman.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Instrument+Sans:wght@400;500;600&family=Caveat+Brush&display=swap" rel="stylesheet">
-<style>
-:root{
-  --bg:#F4F6FC; --bg-alt:#E7ECFA; --surface:#FFFFFF;
-  --text:#0B1233; --muted:#4F587A; --line:#D0D8EE;
-  --brand:#0A3CE6; --accent:#D90F72;
-  --btn:#0A3CE6; --btn-hover:#0830BD;
-  --night:#060B2E; --on-night:#EEF1FF; --muted-night:#A9B2D9; --line-night:rgba(255,255,255,.16);
-  --display:"Bricolage Grotesque","Arial Narrow","Helvetica Neue",Arial,sans-serif;
-  --body:"Instrument Sans","Helvetica Neue",Arial,sans-serif;
-  box-sizing:border-box;
-  padding-top:env(safe-area-inset-top,0px);
-  padding-bottom:env(safe-area-inset-bottom,0px);
-}
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){
-    --bg:#070B22; --bg-alt:#0B1236; --surface:#0F1745;
-    --text:#EEF1FF; --muted:#A3ACD2; --line:#1F2A63;
-    --brand:#7C9AFF; --accent:#FF5CAA;
-    --btn:#2F55F0; --btn-hover:#4667F5;
-    --night:#0C1450;
-  }
-}
-:root[data-theme="dark"]{
-  --bg:#070B22; --bg-alt:#0B1236; --surface:#0F1745;
-  --text:#EEF1FF; --muted:#A3ACD2; --line:#1F2A63;
-  --brand:#7C9AFF; --accent:#FF5CAA;
-  --btn:#2F55F0; --btn-hover:#4667F5;
-  --night:#0C1450;
-}
-
-*,*::before,*::after{box-sizing:inherit}
-html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 76px);-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--text);font:400 1.0625rem/1.6 var(--body);-webkit-font-smoothing:antialiased}
-img,svg{max-width:100%}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{transition:none!important}}
-
-.wrap{max-width:1180px;margin-inline:auto;padding-inline:clamp(20px,4vw,40px)}
-.f-d{font-family:var(--display)}
-.f-b{font-family:var(--body)}
-
-/* Type */
-h1,h2,h3{font-family:var(--display);font-stretch:75%;margin:0}
-h1{font-weight:800;font-size:clamp(2.9rem,8.6vw,6.1rem);line-height:.92;letter-spacing:-.012em;margin-bottom:1.3rem}
-h2{font-weight:800;font-size:clamp(2.3rem,6vw,3.7rem);line-height:.98;letter-spacing:-.008em}
-h3{font-weight:700;font-size:1.5rem;line-height:1.1;font-stretch:85%}
-
-/* Buttons: parallelograms that echo the slash in the logo */
-.btn{display:inline-block;transform:skewX(-10deg);border:2px solid transparent;border-radius:3px;padding:.9rem 1.6rem;font:600 1rem/1 var(--body);text-decoration:none;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
-.btn>span{display:inline-block;transform:skewX(10deg)}
-.btn-primary{background:var(--btn);color:#fff}
-.btn-primary:hover{background:var(--btn-hover)}
-.btn-ghost{border-color:currentColor;color:var(--text)}
-.btn-ghost:hover{background:var(--text);color:var(--bg);border-color:var(--text)}
-.btn-hot{background:#E5177B;color:#fff}
-.btn-hot:hover{background:#FF2E93}
-.btn-line{border-color:rgba(255,255,255,.5);color:var(--on-night)}
-.btn-line:hover{background:#fff;color:#060B2E;border-color:#fff}
-.btn-sm{padding:.65rem 1.15rem;font-size:.95rem}
-
-/* Header */
-.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:var(--bg);background:color-mix(in srgb,var(--bg) 90%,transparent);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:66px}
-.lockup{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--text)}
-.lockup svg{display:block;flex:none}
-.lockup b{display:block;font:700 1.02rem/1 var(--display);letter-spacing:.16em;text-transform:uppercase;font-stretch:100%}
-.lockup b i{font-style:normal;color:var(--brand)}
-.lockup small{display:block;margin-top:4px;font-size:.72rem;letter-spacing:.3em;color:var(--muted);text-transform:uppercase}
-.nav{display:flex;align-items:center;gap:30px}
-.nav a:not(.btn){font-weight:500;font-size:.98rem;text-decoration:none;color:var(--muted);transition:color .2s}
-.nav a:not(.btn):hover{color:var(--text)}
-@media (max-width:820px){.nav a:not(.btn){display:none}}
-
-/* Hero */
-.hero{padding-block:clamp(36px,6vw,76px) clamp(64px,9vw,112px)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(36px,6vw,80px);align-items:center}
-.lede{font-size:clamp(1.08rem,2.2vw,1.25rem);color:var(--muted);max-width:34rem;margin:0 0 2rem}
-.actions{display:flex;flex-wrap:wrap;gap:16px}
-@media (max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
-
-/* Before/after stage: the divider is cut at the slash angle */
-.stage-wrap{width:100%;max-width:470px;margin-inline:auto}
-.stage{--p:50;position:relative;aspect-ratio:4/5;border-radius:6px 30px 6px 30px;overflow:hidden;touch-action:pan-y;cursor:ew-resize;-webkit-user-select:none;user-select:none;background:#17110D;box-shadow:0 34px 60px -32px rgba(6,11,46,.55)}
-.layer{position:absolute;inset:0}
-.layer svg{position:absolute;inset:0;width:100%;height:100%;display:block}
-.layer.before{clip-path:polygon(0 0,calc(var(--p) * 1% + 10%) 0,calc(var(--p) * 1% - 10%) 100%,0 100%)}
-.divider{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;filter:drop-shadow(0 0 5px rgba(0,0,0,.45))}
-.divider line{stroke:#fff;stroke-width:2.5;vector-effect:non-scaling-stroke}
-.knob{position:absolute;left:calc(var(--p) * 1%);top:50%;width:48px;height:48px;margin:-24px 0 0 -24px;border-radius:50%;background:#fff;color:#0B1233;display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.4);cursor:grab}
-.knob:active{cursor:grabbing}
-.tag{position:absolute;top:14px;padding:.4rem .7rem;font:600 .8rem/1 var(--body);background:rgba(0,0,0,.75);color:#fff;border-radius:3px}
-.before .tag{left:14px}
-.after .tag{right:14px;background:#E9A15E;color:#17110D}
-.stage-note{margin:14px 0 0;font-size:.92rem;color:var(--muted)}
-
-/* Sections */
-.sec{padding-block:clamp(60px,9vw,112px)}
-.sec-head{max-width:40rem;margin-bottom:clamp(30px,5vw,56px)}
-.sec-head h2{margin-bottom:.9rem}
-.sec-head p{margin:0;color:var(--muted);max-width:46ch}
-
-/* Work */
-.work-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2.6vw,32px)}
-.tile{margin:0;display:flex;flex-direction:column;min-width:0}
-.tile .art{position:relative;flex:1;min-height:210px;overflow:hidden;border-radius:4px 20px 4px 20px}
-.tile .art svg{position:absolute;inset:0;width:100%;height:100%;display:block}
-.tile-poster{grid-row:span 2}
-.tile-poster .art{min-height:0;border-radius:4px 20px 4px 20px;background:#0A1030}
-.poster-btn{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
-.poster-btn img{display:block;width:100%;height:auto}
-.tile figcaption{padding-top:14px}
-.tile figcaption b{display:block;font:600 1.08rem/1.25 var(--body)}
-.tile figcaption span{display:block;color:var(--muted);font-size:.95rem}
-.chip{display:inline-block!important;margin-left:8px;padding:.15rem .5rem;border:1px solid var(--line);border-radius:3px;font-size:.75rem!important;line-height:1.4;vertical-align:middle;color:var(--muted)}
-@media (max-width:900px){
-  .work-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-}
-@media (max-width:600px){
-  .work-grid{grid-template-columns:minmax(0,1fr)}
-  .tile-poster{grid-row:auto}
-  .tile .art{flex:none;aspect-ratio:4/3;min-height:0}
-  .tile-poster .art{aspect-ratio:auto}
-}
-
-/* Services band with slanted top and bottom */
-.services{background:var(--bg-alt);clip-path:polygon(0 44px,100% 0,100% calc(100% - 44px),0 100%);padding-block:clamp(96px,12vw,150px)}
-.svc-list{list-style:none;margin:0;padding:0}
-.svc{display:grid;grid-template-columns:56px minmax(0,1fr) minmax(0,1.1fr);gap:8px 32px;align-items:start;padding:28px 0;border-top:1px solid var(--line)}
-.svc:last-child{border-bottom:1px solid var(--line)}
-.svc p{margin:0;color:var(--muted);max-width:44ch}
-.svc .deliv{display:block;margin-top:.5rem;font-size:.95rem;font-weight:500;color:var(--text)}
-.ico{width:52px;height:52px;border-radius:14px 4px 14px 4px;display:grid;place-items:center;background:linear-gradient(140deg,var(--g1),var(--g2))}
-.ico svg{width:26px;height:26px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-@media (max-width:760px){
-  .svc{grid-template-columns:52px minmax(0,1fr);gap:6px 18px}
-  .svc .ico{grid-row:span 2}
-  .svc p{grid-column:2}
-}
-
-/* Packages */
-.pkg-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
-.pkg{padding:12px clamp(20px,3vw,40px) 12px 0;display:flex;flex-direction:column}
-.pkg + .pkg{padding-left:clamp(20px,3vw,40px);border-left:1px solid var(--line)}
-.pkg .for{margin:.7rem 0 1.4rem;color:var(--muted);max-width:30ch}
-.pkg ul{list-style:none;margin:0 0 2rem;padding:0;flex:1}
-.pkg li{position:relative;padding:.35rem 0 .35rem 24px}
-.pkg li::before{content:"";position:absolute;left:4px;top:.85rem;width:7px;height:11px;background:var(--accent);transform:skewX(-20deg)}
-.pkg .price{margin:0 0 1.2rem;font-weight:600}
-.pkg .btn{align-self:flex-start}
-.pkg-premium{background:var(--night);color:var(--on-night);clip-path:polygon(0 26px,100% 0,100% 100%,0 100%);margin-block:-28px;padding:64px clamp(24px,3vw,40px) 40px!important;border-left:0!important}
-.pkg-premium .for{color:var(--muted-night)}
-.pkg-premium li::before{background:#FF5CAA}
-.pkg-premium .badge{display:inline-block;align-self:flex-start;margin-bottom:12px;padding:.3rem .6rem;background:linear-gradient(100deg,#0A3CE6,#E5177B);border-radius:3px;font-size:.78rem;font-weight:600;color:#fff}
-.pkg-premium + .pkg{border-left:0}
-@media (max-width:900px){
-  .pkg-grid{grid-template-columns:minmax(0,1fr);gap:40px}
-  .pkg,.pkg + .pkg{padding:0;border:0}
-  .pkg-premium{margin-block:0;padding:64px 24px 32px!important}
-}
-
-/* Process: a real sequence */
-.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
-.steps li{border-top:1px solid var(--line);padding-top:36px;position:relative}
-.steps .n{position:absolute;top:-19px;left:0;min-width:38px;padding:.55rem .8rem;background:var(--text);color:var(--bg);font:700 1rem/1 var(--display);text-align:center;transform:skewX(-12deg)}
-.steps .n b{display:inline-block;font-weight:700;transform:skewX(12deg)}
-.steps p{margin:.6rem 0 0;color:var(--muted)}
-@media (max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:48px}}
-@media (max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}}
-
-/* Contact */
-.contact{background:var(--night);color:var(--on-night);clip-path:polygon(0 44px,100% 0,100% 100%,0 100%);padding-block:clamp(110px,13vw,170px) 56px}
-.contact h2{font-size:clamp(2.7rem,8.4vw,6rem);line-height:.92;max-width:12ch;margin-bottom:1.6rem}
-.contact .lede{color:var(--muted-night)}
-.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:clamp(44px,6vw,72px) 0 0;padding-top:28px;border-top:1px solid var(--line-night)}
-.facts dt{font-size:.85rem;color:var(--muted-night);margin-bottom:4px}
-.facts dd{margin:0;font-weight:500;overflow-wrap:anywhere}
-.facts a{text-decoration-color:rgba(255,255,255,.4);text-underline-offset:3px}
-.facts a:hover{text-decoration-color:#fff}
-.foot{margin:44px 0 0;font-size:.92rem;color:var(--muted-night)}
-@media (max-width:760px){.facts{grid-template-columns:minmax(0,1fr)}}
-
-/* Lightbox */
-dialog.lightbox{padding:0;border:0;background:transparent;width:min(720px,94vw);max-width:none;max-height:94vh;overflow:auto;color:#fff}
-dialog.lightbox::backdrop{background:rgba(4,7,28,.86)}
-dialog.lightbox img{display:block;width:100%;height:auto;border-radius:4px}
-.lightbox .close{position:fixed;top:calc(env(safe-area-inset-top,0px) + 12px);right:12px;padding:.7rem 1rem;border:0;border-radius:3px;background:#fff;color:#0B1233;font:600 .95rem/1 var(--body);cursor:pointer}
-
-/* ===== v2: more colour, landscape poster feature, staggered posters ===== */
-.hero{position:relative;isolation:isolate;overflow:hidden}
-.hero::before{content:"";position:absolute;z-index:-1;right:-10%;top:-18%;width:min(60vw,700px);aspect-ratio:1;background:radial-gradient(circle,rgba(229,23,123,.26),rgba(229,23,123,0) 66%)}
-.hero::after{content:"";position:absolute;z-index:-1;left:-12%;bottom:-24%;width:min(50vw,560px);aspect-ratio:1;background:radial-gradient(circle,rgba(255,210,31,.4),rgba(255,210,31,0) 66%)}
-.stage-wrap{position:relative}
-.stage-wrap::before{content:"";position:absolute;z-index:-1;right:-26px;top:-26px;width:58%;height:48%;background:radial-gradient(var(--accent) 1.7px,transparent 2px) 0 0/16px 16px;opacity:.55}
-.stage-wrap::after{content:"";position:absolute;z-index:-1;left:-16px;bottom:34px;width:72%;height:62%;background:#FFD21F;border-radius:6px 30px 6px 30px;transform:skewX(-4deg)}
-
-.band-wrap{overflow:hidden;padding-block:30px;margin-bottom:clamp(36px,6vw,64px)}
-.band{margin-inline:-3%;background:linear-gradient(100deg,#E5177B,#FF3D9A);color:#fff;transform:rotate(-1.4deg);overflow:hidden}
-.band-track{display:flex;width:max-content;animation:slide 38s linear infinite}
-.band-grp{display:flex;flex:none}
-.band-grp span{display:flex;align-items:center;padding:.95rem 0 .95rem 1.6rem;font:700 1.2rem/1 var(--display);font-stretch:85%;white-space:nowrap}
-.band-grp span::after{content:"";width:9px;height:14px;margin-left:1.6rem;background:#FFD21F;transform:skewX(-20deg)}
-@keyframes slide{to{transform:translateX(-50%)}}
-@media (prefers-reduced-motion: reduce){.band-track{animation:none}}
-
-.sub{display:flex;align-items:center;gap:14px;margin:clamp(56px,8vw,104px) 0 22px;font-size:1.7rem}
-.sub::before{content:"";width:14px;height:30px;background:#FFD21F;transform:skewX(-20deg);flex:none}
-.sub:first-of-type{margin-top:0}
-
-.mat{position:relative;padding:clamp(8px,1.5vw,16px);border-radius:4px 28px 4px 28px;background:linear-gradient(135deg,var(--m1),var(--m2));transition:transform .25s}
-.mat:hover{transform:translateY(-4px)}
-.mat img{display:block;width:100%;height:auto;border-radius:3px 20px 3px 20px;box-shadow:0 22px 40px -20px rgba(0,0,0,.55)}
-.feature{--m1:#E5177B;--m2:#FFD21F}
-.feature .mat{transform:rotate(-.6deg)}
-.feature .mat:hover{transform:rotate(0) translateY(-4px)}
-.feature-cap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 28px;margin-top:26px}
-.feature-cap p{margin:.4rem 0 0;color:var(--muted);max-width:52ch}
-
-.poster-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);align-items:start}
-.pp:nth-child(2){margin-top:clamp(0px,5vw,64px)}
-.pp-blue{--m1:#0A3CE6;--m2:#D90F72}
-.pp-green{--m1:#0E8A4B;--m2:#8FD14F}
-.cta-card{align-self:stretch;display:flex;flex-direction:column;justify-content:flex-end;gap:14px;padding:60px clamp(22px,3vw,36px) clamp(24px,3vw,36px);background:var(--night);color:var(--on-night);clip-path:polygon(0 26px,100% 0,100% 100%,0 100%)}
-.cta-card h3{font-size:1.9rem}
-.cta-card p{margin:0 0 6px;color:var(--muted-night)}
-.cta-card .btn{align-self:flex-start}
-@media (max-width:900px){.poster-row{grid-template-columns:repeat(2,minmax(0,1fr))}.cta-card{grid-column:1/-1;min-height:0}}
-@media (max-width:600px){.poster-row{grid-template-columns:minmax(0,1fr)}.pp:nth-child(2){margin-top:0}}
-
-@media (min-width:901px){.work-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.work-grid .tile .art{flex:none;aspect-ratio:4/3;min-height:0}
-
-dialog.lightbox{width:min(1180px,94vw)}
-dialog.lightbox img{width:auto;max-width:100%;max-height:90vh;margin-inline:auto}
-
-/* ===== v3: stickers, hover states, watermark ===== */
-.sticker{position:absolute;z-index:3;padding:.5rem .85rem;border-radius:3px;font:400 1.4rem/1 "Caveat Brush","Segoe Script","Bradley Hand",cursive;box-shadow:0 12px 22px -12px rgba(0,0,0,.55)}
-.s1{top:-16px;left:-12px;background:var(--surface);color:var(--text);transform:rotate(-6deg)}
-.s2{right:-10px;bottom:82px;background:#E5177B;color:#fff;transform:rotate(5deg)}
-.feature{position:relative}
-.note{position:absolute;z-index:3;top:-20px;right:clamp(12px,4vw,48px);padding:.55rem 1rem;background:var(--night);color:#FFD21F;border-radius:3px;font:400 1.5rem/1 "Caveat Brush","Segoe Script","Bradley Hand",cursive;transform:rotate(3deg)}
-
-.nav a:not(.btn){position:relative}
-.nav a:not(.btn)::after{content:"";position:absolute;left:0;right:0;bottom:-7px;height:3px;background:#E5177B;transform:skewX(-20deg) scaleX(0);transition:transform .2s}
-.nav a:not(.btn):hover::after{transform:skewX(-20deg) scaleX(1)}
-
-.sec-head h2::after{content:"";display:block;width:92px;height:8px;margin-top:18px;background:linear-gradient(90deg,#E5177B,#FFD21F);transform:skewX(-20deg)}
-
-.work-grid .tile .art{box-shadow:10px 10px 0 var(--sh,#FFD21F);transition:transform .2s,box-shadow .2s}
-.work-grid .tile:nth-child(2) .art{--sh:#E5177B}
-.work-grid .tile:nth-child(3) .art{--sh:#0A3CE6}
-.work-grid .tile:nth-child(4) .art{--sh:#7BC41E}
-.work-grid .tile:hover .art{transform:translate(4px,4px);box-shadow:5px 5px 0 var(--sh)}
-
-.svc{transition:background .25s}
-.svc:hover{background:linear-gradient(90deg,rgba(229,23,123,.09),transparent 70%)}
-.ico{transition:transform .25s}
-.svc:hover .ico{transform:rotate(-9deg) scale(1.08)}
-
-.pkg-premium{background:radial-gradient(circle at 100% 0,rgba(229,23,123,.5),transparent 55%),var(--night)}
-
-.steps li{border-top:2px dashed var(--line)}
-.steps .n{background:linear-gradient(100deg,#0A3CE6,#E5177B);color:#fff}
-
-.contact .wrap{position:relative}
-.contact .wrap>*:not(.mark){position:relative;z-index:1}
-.mark{position:absolute;right:-2%;bottom:-.2em;z-index:0;font:800 clamp(5rem,21vw,17rem)/1 var(--display);font-stretch:75%;color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.16);white-space:nowrap;pointer-events:none;user-select:none}
-.contact h2{text-shadow:4px 4px 0 rgba(229,23,123,.55)}
-
-/* ===== v4: why-us cards, yellow band, chat button, scroll bar ===== */
-.why-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2.4vw,28px);align-items:start}
-.why-grid li{background:var(--surface);padding:26px 24px 30px;border-top:6px solid var(--c);border-radius:2px 24px 2px 24px;box-shadow:0 22px 30px -24px rgba(6,11,46,.45)}
-.why-grid li:nth-child(even){margin-top:30px}
-.why-grid .wi{display:grid;place-items:center;width:52px;height:52px;margin-bottom:18px;border-radius:50%;background:var(--c);color:#0B1233}
-.why-grid svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.why-grid p{margin:.5rem 0 0;color:var(--muted)}
-@media (max-width:900px){.why-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.why-grid li:nth-child(even){margin-top:0}}
-@media (max-width:520px){.why-grid{grid-template-columns:minmax(0,1fr)}}
-
-.band-y{margin-bottom:-18px;padding-block:22px}
-.band-y .band{background:#FFD21F;color:#0B1233;transform:rotate(1.2deg)}
-.band-y .band-grp span::after{background:#E5177B}
-.band-y .band-track{animation-direction:reverse}
-
-.fab{position:fixed;right:16px;bottom:calc(env(safe-area-inset-bottom,0px) + 16px);z-index:40;box-shadow:0 14px 26px -10px rgba(229,23,123,.7)}
-.fab svg{width:18px;height:18px;margin:-3px 8px -3px 0;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linejoin:round}
-.progress{position:fixed;top:env(safe-area-inset-top,0px);left:0;z-index:50;width:100%;height:4px;background:linear-gradient(90deg,#E5177B,#FFD21F,#0A3CE6);transform-origin:0 50%;transform:scaleX(var(--s,0));pointer-events:none}
-
-/* ===== v5: texture, palette, FAQ, theme switch ===== */
-body{background-image:radial-gradient(rgba(10,60,230,.09) 1px,transparent 1.3px);background-size:22px 22px}
-::selection{background:#FFD21F;color:#0B1233}
-.theme{display:grid;place-items:center;width:42px;height:42px;padding:0;border:1px solid var(--line);border-radius:50%;background:transparent;color:var(--text);cursor:pointer;transition:background .2s}
-.theme:hover{background:var(--bg-alt)}
-.theme svg{width:20px;height:20px;stroke:currentColor;stroke-width:2;fill:none}
-
-.pal{display:flex;gap:12px;margin:0;padding:0;list-style:none}
-.pal li{flex:1 1 0;min-width:0}
-.pal li:first-child{flex-grow:2}
-.sw{display:block;width:100%;min-height:170px;padding:20px 22px;border:0;border-radius:3px;background:var(--c);color:var(--t);text-align:left;cursor:pointer;transform:skewX(-8deg);transition:transform .2s;font:500 .95rem/1.3 var(--body)}
-.sw>span{display:block;transform:skewX(8deg)}
-.sw b{display:block;font:700 1.25rem/1.1 var(--display)}
-.sw em{display:block;margin-top:4px;font-style:normal;opacity:.85}
-.sw:hover{transform:skewX(-8deg) translateY(-6px)}
-@media (max-width:700px){.pal{flex-wrap:wrap}.pal li,.pal li:first-child{flex:1 1 40%}}
-
-.faq{max-width:50rem}
-.faq details{border-top:1px solid var(--line)}
-.faq details:last-child{border-bottom:1px solid var(--line)}
-.faq summary{display:flex;justify-content:space-between;gap:16px;padding:22px 0;list-style:none;cursor:pointer;font:700 1.3rem/1.2 var(--display);font-stretch:85%}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"";flex:none;width:16px;height:16px;margin-top:4px;background:linear-gradient(#E5177B,#E5177B) center/100% 3px no-repeat,linear-gradient(#E5177B,#E5177B) center/3px 100% no-repeat;transition:transform .2s}
-.faq details[open] summary::after{transform:rotate(45deg)}
-.faq details p{margin:0 0 22px;max-width:60ch;color:var(--muted)}
-
-/* ===== v6: chips, scrapbook posters, stripes, socials, cursor glow ===== */
-.hero{background:radial-gradient(380px circle at var(--mx,78%) var(--my,28%),rgba(229,23,123,.13),transparent 62%)}
-.chips{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0 0;padding:0;list-style:none}
-.chips li{display:flex;align-items:center;gap:9px;padding:.5rem .95rem;border:1px solid var(--line);border-radius:3px;background:var(--surface);font-weight:500;font-size:.95rem}
-.chips li::before{content:"";width:8px;height:14px;background:var(--c);transform:skewX(-20deg)}
-
-.pp:nth-child(1) .mat{transform:rotate(-1.6deg)}
-.pp:nth-child(2) .mat{transform:rotate(1.4deg)}
-.pp:nth-child(1) .mat:hover,.pp:nth-child(2) .mat:hover{transform:rotate(0) translateY(-4px)}
-.band:hover .band-track{animation-play-state:paused}
-
-#why{position:relative;isolation:isolate;overflow:hidden}
-#why::before,#why::after{content:"";position:absolute;z-index:-1;top:0;bottom:0;transform:skewX(-20deg)}
-#why::before{right:8%;width:70px;background:rgba(255,210,31,.35)}
-#why::after{right:calc(8% + 100px);width:26px;background:rgba(229,23,123,.28)}
-
-.social{display:flex;gap:12px;margin-top:28px}
-.social a{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--b);color:#fff;transition:transform .2s}
-.social a:hover{transform:translateY(-4px) rotate(-6deg)}
-.social svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-
-/* ===== v7: shine, script tagline, mobile section bar, hover lifts ===== */
-.mat{overflow:hidden}
-.mat::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 38%,rgba(255,255,255,.5) 50%,transparent 62%);transform:translateX(-130%);transition:transform .8s;pointer-events:none}
-.mat:hover::after{transform:translateX(130%)}
-
-.script{display:flex;align-items:center;gap:12px;margin:24px 0 0;color:var(--accent);font:400 1.7rem/1 "Caveat Brush","Segoe Script","Bradley Hand",cursive;transform:rotate(-2deg);transform-origin:left}
-.script svg{width:70px;height:36px;flex:none;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
-
-.why-grid li{transition:transform .25s}
-.why-grid li:hover{transform:translateY(-6px)}
-.top-link{margin-top:26px}
-
-.subnav{display:none}
-@media (max-width:820px){
-  html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 122px)}
-  .subnav{display:flex;gap:8px;overflow-x:auto;padding:0 20px 12px;scrollbar-width:none}
-  .subnav::-webkit-scrollbar{display:none}
-  .subnav a{flex:none;padding:.45rem .9rem;border:1px solid var(--line);border-radius:3px;background:var(--surface);font-weight:500;font-size:.92rem;text-decoration:none}
-}
-
-/* ===== v8: poster tape + poster gallery lightbox ===== */
-.pp{position:relative}
-.pp::before{content:"";position:absolute;z-index:3;top:-13px;left:50%;width:96px;height:26px;margin-left:-48px;background:rgba(255,210,31,.88);box-shadow:0 3px 8px rgba(0,0,0,.22);transform:rotate(-4deg)}
-.pp:nth-child(2)::before{background:rgba(229,23,123,.82);transform:rotate(5deg)}
-.lb-bar{position:sticky;bottom:0;display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:10px;padding:10px 12px;background:rgba(6,11,46,.94);border-radius:3px;font:600 .95rem/1.3 var(--body);text-align:center}
-.lb-bar button{flex:none;width:46px;height:46px;border:0;border-radius:3px;background:linear-gradient(100deg,#E5177B,#FF3D9A);color:#fff;font:700 1.7rem/1 var(--body);cursor:pointer}
-
-/* ===== v9: page-load reveal + quote form ===== */
-@media (prefers-reduced-motion: no-preference){
-  .hero-copy>*{animation:rise .75s cubic-bezier(.2,.7,.2,1) both}
-  .hero-copy>:nth-child(2){animation-delay:.09s}
-  .hero-copy>:nth-child(3){animation-delay:.18s}
-  .hero-copy>:nth-child(4){animation-delay:.27s}
-  .hero-copy>:nth-child(5){animation-delay:.36s}
-}
-@keyframes rise{from{opacity:0;transform:translateY(24px)}}
-
-.quote{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:46rem;margin-top:44px;padding:clamp(20px,3vw,34px);background:rgba(255,255,255,.06);border:1px solid var(--line-night);border-radius:4px 26px 4px 26px}
-.quote h3{grid-column:1/-1;font-size:1.7rem}
-.quote label{display:grid;gap:6px;font-size:.92rem;color:var(--muted-night)}
-.quote .full{grid-column:1/-1}
-.quote input,.quote select,.quote textarea{width:100%;padding:.8rem .9rem;border:1px solid rgba(255,255,255,.3);border-radius:3px;background:rgba(6,11,46,.65);color:#fff;font:400 1rem/1.4 var(--body)}
-.quote textarea{min-height:110px;resize:vertical}
-.quote option{color:#0B1233}
-.quote .btn{grid-column:1/-1;justify-self:start}
-@media (max-width:640px){.quote{grid-template-columns:minmax(0,1fr)}}
-
-/* ===== v10: colour stars that react to the mouse ===== */
-#stars{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
-.btn-hot{background:linear-gradient(100deg,#E5177B,#FF3D9A)}
-.btn-hot:hover{background:linear-gradient(100deg,#FF2E93,#FF6FB5)}
-
-/* ===== v11: panda says hi ===== */
-.hi{display:flex;align-items:center;gap:14px;margin-bottom:22px}
-.panda{font-size:3.4rem;line-height:1;display:inline-block;filter:drop-shadow(0 8px 10px rgba(6,11,46,.25))}
-.bubble{position:relative;padding:.65rem 1.05rem;background:var(--surface);color:var(--text);border:2px solid var(--text);border-radius:3px 20px 20px 20px;font:400 1.6rem/1 "Caveat Brush","Segoe Script","Bradley Hand",cursive}
-/* .bubble::before{content:"";position:absolute;left:-9px;top:18px;width:14px;height:14px;background:var(--surface);border-left:2px solid var(--text);border-bottom:2px solid var(--text);transform:rotate(45deg)} */
-.wave{display:inline-block;transform-origin:70% 80%}
-@media (prefers-reduced-motion: no-preference){
-  .hero-copy>:nth-child(6){animation-delay:.45s}
-  .panda{animation:bob 2.6s ease-in-out infinite}
-  .wave{animation:wave 2.2s ease-in-out infinite}
-}
-@keyframes bob{50%{transform:translateY(-6px) rotate(-3deg)}}
-@keyframes wave{0%,100%{transform:rotate(0)}15%{transform:rotate(16deg)}30%{transform:rotate(-8deg)}45%{transform:rotate(16deg)}60%{transform:rotate(-4deg)}75%{transform:rotate(10deg)}}
-
-/* ===== v12: movable panda ===== */
-.panda{cursor:grab;touch-action:none;-webkit-user-select:none;user-select:none}
-.hi.moved{position:fixed;z-index:45;margin:0}
-.hi.grabbing .panda{cursor:grabbing;animation:none;transform:scale(1.15) rotate(-8deg)}
-
-/* ===== v13: glow footer, poster headings, scrollbar, service bars ===== */
-.contact{background:radial-gradient(520px circle at 86% 18%,rgba(229,23,123,.38),transparent 62%),radial-gradient(560px circle at 8% 92%,rgba(10,60,230,.5),transparent 62%),var(--night)}
-.sec-head h2{text-shadow:3px 3px 0 rgba(255,210,31,.75)}
-html{scrollbar-color:#E5177B var(--bg-alt)}
-::-webkit-scrollbar{width:12px}
-::-webkit-scrollbar-track{background:var(--bg-alt)}
-::-webkit-scrollbar-thumb{background:linear-gradient(#E5177B,#0A3CE6);border-radius:6px;border:2px solid var(--bg-alt)}
-.svc{position:relative}
-.svc::before{content:"";position:absolute;left:-14px;top:28px;bottom:28px;width:5px;background:var(--bar,#E5177B);transform:skewX(-20deg);opacity:0;transition:opacity .2s}
-.svc:hover::before{opacity:1}
-.svc:nth-child(1){--bar:#0A3CE6}.svc:nth-child(2){--bar:#E5177B}.svc:nth-child(3){--bar:#FF8A00}
-.svc:nth-child(4){--bar:#3C9D1F}.svc:nth-child(5){--bar:#7B2FF2}.svc:nth-child(6){--bar:#F5A800}
-
-/* ===== v14: star switch, small hovers ===== */
-.pkg h3{position:relative;display:inline-block}
-.pkg h3::after{content:"";position:absolute;left:0;right:0;bottom:-5px;height:4px;background:#FFD21F;transform:skewX(-20deg) scaleX(0);transform-origin:left;transition:transform .25s}
-.pkg:hover h3::after{transform:skewX(-20deg) scaleX(1)}
-.steps .n{transition:transform .2s}
-.steps li:hover .n{transform:skewX(-12deg) translateY(-5px)}
-.faq details[open]{background:linear-gradient(90deg,rgba(255,210,31,.18),transparent 65%)}
-.faq summary{padding-inline:6px}
-dialog.lightbox img{border:4px solid #FFD21F}
-
-/* ===== v15: landscape poster section ===== */
-.land{background:linear-gradient(135deg,rgba(255,210,31,.16),rgba(229,23,123,.11));clip-path:polygon(0 36px,100% 0,100% calc(100% - 36px),0 100%);padding-block:clamp(90px,11vw,140px);margin-bottom:clamp(24px,4vw,48px)}
-.land-grid{display:grid;grid-template-columns:minmax(0,2.15fr) minmax(0,1fr);gap:clamp(22px,3.4vw,44px);align-items:start}
-.land-side{display:flex;flex-direction:column;gap:20px;align-self:stretch}
-.spec{padding:58px 26px 28px;background:var(--night);color:var(--on-night);clip-path:polygon(0 26px,100% 0,100% 100%,0 100%)}
-.spec h3{font-size:1.7rem;margin-bottom:12px}
-.spec ul{list-style:none;margin:0 0 18px;padding:0}
-.spec li{position:relative;padding:.4rem 0 .4rem 24px}
-.spec li::before{content:"";position:absolute;left:4px;top:.85rem;width:7px;height:11px;background:#FFD21F;transform:skewX(-20deg)}
-.spec .fmt{margin:0;font-size:.92rem;color:var(--muted-night)}
-.slot{flex:1;display:grid;place-content:center;gap:6px;min-height:150px;padding:22px;border:2px dashed var(--accent);border-radius:4px 24px 4px 24px;text-align:center;text-decoration:none;transition:background .2s}
-.slot:hover{background:rgba(229,23,123,.09)}
-.slot b{font:700 1.25rem/1.2 var(--display)}
-.slot span{color:var(--muted);font-size:.95rem}
-@media (max-width:900px){.land-grid{grid-template-columns:minmax(0,1fr)}}
-
-/* ===== v16: announcement bar, footer links, 3D poster tilt ===== */
-.announce{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 16px;padding:.6rem 16px;background:#FFD21F;color:#0B1233;font-weight:600;font-size:.95rem;text-align:center}
-.announce a{padding:.3rem .8rem;border-radius:3px;background:#0B1233;color:#FFD21F;text-decoration:none;transform:skewX(-10deg)}
-.announce a:hover{background:#E5177B;color:#fff}
-.mat img{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .2s ease-out}
-.foot-nav{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:20px;font-size:.95rem}
-.foot-nav a{color:var(--on-night);text-decoration-color:rgba(255,255,255,.35);text-underline-offset:4px}
-.foot-nav a:hover{text-decoration-color:#FFD21F}
-
-/* ===== v17: complete mobile pass ===== */
-body{overflow-x:clip}
-.wrap{padding-left:max(clamp(20px,4vw,40px),env(safe-area-inset-left,0px));padding-right:max(clamp(20px,4vw,40px),env(safe-area-inset-right,0px))}
-.theme{width:44px;height:44px}
-.bubble{min-width:0}
-@media (max-width:820px){
-  .nav{gap:10px}
-  .subnav a{display:inline-flex;align-items:center;min-height:40px}
-  .announce{font-size:.9rem}
-}
-@media (max-width:600px){
-  .top .wrap{height:60px;gap:10px}
-  .hi{gap:10px}
-  .panda{font-size:2.8rem}
-  .bubble{padding:.55rem .85rem;font-size:1.35rem}
-  .script{font-size:1.45rem}
-  .script svg{display:none}
-  .sticker,.note{font-size:1.2rem}
-  .note{max-width:80%;right:12px}
-  .band-grp span{padding:.8rem 0 .8rem 1.2rem;font-size:1rem}
-  .band-grp span::after{margin-left:1.2rem}
-  .sub{margin-top:56px;font-size:1.45rem}
-  .sw{min-height:120px}
-  .spec{padding:54px 22px 24px}
-  .quote{padding:20px}
-  .quote h3,.cta-card h3{font-size:1.5rem}
-  .contact{padding-bottom:110px}
-  .fab{right:12px}
-  dialog.lightbox img{max-height:calc(100dvh - 150px)}
-}
-@media (max-width:480px){
-  .nav .btn{display:none}
-  .lockup small{display:none}
-}
-@media (max-width:380px){
-  .lockup b{font-size:.95rem;letter-spacing:.1em}
-  h1{font-size:2.6rem}
-  .chips li{padding:.45rem .7rem;font-size:.88rem}
-}
-@media (max-height:480px) and (max-width:900px){
-  .top{position:static}
-  html{scroll-padding-top:12px}
-}
-.contact{overflow:hidden}
-.mark{right:0}
-
-@media (max-width:600px){
-  .note{position:static;display:inline-block;max-width:100%;margin:0 0 16px;transform:rotate(-2deg)}
-  .announce{padding:.5rem 12px;gap:6px 12px;font-size:.85rem}
-}
-
-/* ===== v18: share files + save notes ===== */
-.share-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px);align-items:start}
-.scard{background:var(--surface);padding:clamp(20px,3vw,32px);border-top:6px solid var(--c);border-radius:2px 24px 2px 24px;box-shadow:0 22px 30px -24px rgba(6,11,46,.45)}
-.scard h3{margin-bottom:6px}
-.scard>p{margin:0 0 18px;color:var(--muted)}
-.drop{position:relative;display:grid;place-items:center;align-content:center;gap:6px;min-height:200px;padding:24px;border:2px dashed var(--accent);border-radius:4px 24px 4px 24px;text-align:center;cursor:pointer;transition:background .2s,transform .2s}
-.drop:hover,.drop:focus-within{background:rgba(229,23,123,.07)}
-.drop.over{background:rgba(229,23,123,.14);border-style:solid;transform:scale(1.015)}
-.drop input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
-.drop svg{width:44px;height:44px;fill:none;stroke:var(--accent);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.drop b{font:700 1.25rem/1.2 var(--display)}
-.drop span{color:var(--muted);font-size:.95rem}
-.flist,.nlist{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px}
-.item{display:flex;align-items:center;gap:12px;padding:.7rem .9rem;border:1px solid var(--line);border-radius:3px;background:var(--bg)}
-.item .nm{flex:1;min-width:0;overflow-wrap:anywhere;font-weight:500}
-.item small{display:block;color:var(--muted);font-weight:400}
-.item .nt{flex:1;min-width:0}
-.item .nt b{display:block;overflow-wrap:anywhere}
-.item .nt p{margin:2px 0 0;color:var(--muted);font-size:.95rem;white-space:pre-wrap;overflow-wrap:anywhere;max-height:4.8em;overflow:hidden}
-.item .nt small{display:block;margin-top:4px;color:var(--muted)}
-.acts{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end}
-.mbtn{min-height:40px;padding:.45rem .8rem;border:1px solid var(--line);border-radius:3px;background:var(--surface);color:var(--text);font:600 .88rem/1 var(--body);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
-.mbtn:hover{background:var(--bg-alt)}
-.mbtn.del:hover{background:#E5177B;border-color:#E5177B;color:#fff}
-.smsg{min-height:1.4em;margin:12px 0 0;font-size:.92rem;color:var(--muted)}
-.smsg.err{color:var(--accent)}
-.empty{padding:.9rem;border:1px dashed var(--line);border-radius:3px;color:var(--muted);font-size:.95rem;text-align:center}
-.nform{display:grid;gap:12px}
-.nform label{display:grid;gap:6px;font-size:.92rem;color:var(--muted)}
-.nform input,.nform textarea{width:100%;padding:.8rem .9rem;border:1px solid var(--line);border-radius:3px;background:var(--bg);color:var(--text);font:400 1rem/1.4 var(--body)}
-.nform textarea{min-height:150px;resize:vertical}
-.nform .row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-.keep{margin:18px 0 0;font-size:.92rem;color:var(--muted)}
-.keep a{color:var(--brand)}
-@media (max-width:900px){.share-grid{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:520px){.item{flex-wrap:wrap}.acts{width:100%;justify-content:flex-start}}
-</style>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>BrandCraft by Fazal | Brand, UI/UX and web design</title>
+    <meta name="description" content="Fazal Ul Rehman designs logos, brand identities, websites and social media visuals. See selected work and get a quote.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-10 -14 102 86'%3E%3Crect x='-10' y='-14' width='102' height='86' rx='14' fill='%23060B2E'/%3E%3Cpath fill='%230A3CE6' d='M2 4H14V52H2Z M14 27 34 4H49L26 31Z M20 33 49 52H34L14 40Z'/%3E%3Cpath fill='%23fff' d='M54 4H80V15H66V23H77V33H66V52H54Z'/%3E%3Cpath stroke='%23E5177B' stroke-width='3' fill='none' stroke-linecap='round' d='M0 57 63 1'/%3E%3C/svg%3E">
+    <meta name="theme-color" content="#060B2E">
+    <meta property="og:title" content="BrandCraft by Fazal | Brand, UI/UX and web design">
+    <meta property="og:description" content="Logos, brand identities, websites and posters by Fazal Ul Rehman.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Instrument+Sans:wght@400;500;600&family=Caveat+Brush&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
-<body>
-<canvas id="stars" aria-hidden="true"></canvas>
 
-<!-- Shared SVG defs -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<body>
+    <canvas id="stars" aria-hidden="true"></canvas>
+    <!-- Shared SVG defs -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <defs>
     <linearGradient id="gCopper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F0AE6C"/><stop offset="1" stop-color="#B8622B"/></linearGradient>
     <linearGradient id="gBlueBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1F52FF"/><stop offset="1" stop-color="#071A7A"/></linearGradient>
@@ -578,56 +38,64 @@ body{overflow-x:clip}
     </symbol>
   </defs>
 </svg>
-
-<div class="progress" id="progress" aria-hidden="true"></div>
-<a class="btn btn-hot fab" href="https://wa.me/923012292471?text=Hi%20Fazal%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>Chat</span></a>
-
-<div class="announce"><span>New: portfolio and business websites are now available.</span><a href="https://wa.me/923012292471?text=Hi%20Fazal%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20a%20website.%20Can%20you%20send%20a%20quote%3F" target="_blank" rel="noopener">Get a quote</a></div>
-
-<header class="top">
-  <div class="wrap">
-    <a class="lockup" href="#top" aria-label="BrandCraft by Fazal, back to top">
-      <svg width="41" height="29" viewBox="0 0 82 58" aria-hidden="true"><use href="#kf" width="82" height="58"/></svg>
-      <span><b>Brand<i>Craft</i></b><small>by Fazal</small></span>
-    </a>
-    <nav class="nav" aria-label="Main">
-      <a href="#landscape">Landscape</a>
-      <a href="#work">Work</a>
-      <a href="#services">Services</a>
-      <a href="#packages">Packages</a>
-      <a href="#share">Share</a>
-      <a href="#contact">Contact</a>
-      <button class="theme" type="button" id="starBtn" aria-pressed="true" aria-label="Turn the background stars on or off"><span aria-hidden="true">&#x2728;</span></button>
-      <button class="theme" type="button" id="themeBtn" aria-label="Switch between light and dark theme"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
-      <a class="btn btn-primary btn-sm" href="https://wa.me/923012292471?text=Hi%20Fazal%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener"><span>Hire me</span></a>
-    </nav>
-  </div>
-  <nav class="subnav" aria-label="Sections">
-    <a href="#landscape">Landscape</a><a href="#work">Work</a><a href="#services">Services</a><a href="#why">Why us</a><a href="#packages">Packages</a><a href="#share">Share</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
-  </nav>
-</header>
-
-<main>
-<section class="hero" id="top">
-  <div class="wrap">
-    <div class="hero-copy">
-      <div class="hi-slot" id="hiSlot"><div class="hi" id="hi"><span class="panda" id="panda" role="button" tabindex="0" title="Drag me anywhere. Double-click to send me home." aria-label="Panda mascot. Drag to move, use arrow keys to nudge, double-click to send home">&#x1F43C;</span><span class="bubble">Hi, I'm Fazal! <span class="wave" aria-hidden="true">&#x1F44B;</span></span></div></div>
-      <h1>Brands that look as good as your business.</h1>
-      <p class="lede">I'm Fazal, a UI designer and web developer. I design the logo, the visuals and the website, so customers see one confident brand wherever they find you.</p>
-      <div class="actions">
-        <a class="btn btn-primary" href="#work"><span>See the work</span></a>
-        <a class="btn btn-ghost" href="https://wa.me/923012292471?text=Hi%20Fazal%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener"><span>Message on WhatsApp</span></a>
-      </div>
-      <ul class="chips"><li style="--c:#E5177B">Websites</li><li style="--c:#FFD21F">Posters</li><li style="--c:#0A3CE6">Logos</li><li style="--c:#0E8A4B">Social media</li></ul>
-      <p class="script">Designing brands, creating impact<svg viewBox="0 0 80 40" aria-hidden="true"><path d="M4 8c24 0 42 4 52 18M56 26l-13-2M56 26l-3-13"/></svg></p>
-    </div>
-
-    <div class="stage-wrap">
-      <span class="sticker s1">Your vision, our design</span>
-      <span class="sticker s2">Now booking</span>
-      <div class="stage" id="stage">
-        <div class="layer after">
-          <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="After: a refined Nook Coffee Roasters logo on espresso brown with a copper cup mark">
+    <div class="progress" id="progress" aria-hidden="true"></div>
+    <a class="btn btn-hot fab" href="https://wa.me/923132589676?text=Hi%20Fazal%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>Chat</span></a>
+    <div class="announce"><span>New: portfolio and business websites are now available.</span><a href="https://wa.me/923132589676?text=Hi%20Fazal%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20a%20website.%20Can%20you%20send%20a%20quote%3F" target="_blank" rel="noopener">Get a quote</a></div>
+    <header class="top">
+        <div class="wrap">
+            <a class="lockup" href="#top" aria-label="BrandCraft by Fazal, back to top">
+                <svg width="41" height="29" viewBox="0 0 82 58" aria-hidden="true"><use href="#kf" width="82" height="58"/></svg>
+                <span><b>Brand<i>Craft</i></b><small>by Fazal</small></span>
+            </a>
+            <button type="button" class="burger" aria-expanded="false" aria-label="Menu">&#9776;</button>
+            <nav class="nav" aria-label="Main">
+                <a href="#landscape">Landscape</a>
+                <a href="#work">Work</a>
+                <a href="#projects">Projects</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#reviews">Ratings</a>
+                <a href="#services">Services</a>
+                <a href="#packages">Packages</a>
+                <a href="#share">Share</a>
+                <a href="#contact">Contact</a>
+                <button class="theme" type="button" id="starBtn" aria-pressed="true" aria-label="Turn the background stars on or off"><span aria-hidden="true">&#x2728;</span></button>
+                <button class="theme" type="button" id="themeBtn" aria-label="Switch between light and dark theme"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+                <a class="btn btn-primary btn-sm" href="https://wa.me/923132589676?text=Hi%20Fazal%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener"><span>Hire me</span></a>
+            </nav>
+        </div>
+        <nav class="subnav" aria-label="Sections"><a href="#gallery">Gallery</a><a href="#projects">My projects</a><a href="#types">Project types</a><a href="#reviews">Ratings</a>
+            <a href="#landscape">Landscape</a><a href="#work">Work</a><a href="#services">Services</a><a href="#why">Why us</a><a href="#packages">Packages</a><a href="#share">Share</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <section class="hero" id="top">
+            <div class="wrap">
+                <div class="hero-copy">
+                    <div class="hi-slot" id="hiSlot">
+                        <div class="hi" id="hi">
+                            <span class="bubble">Hi <span class="wave" aria-hidden="true">&#x1F44B;</span> I am Fazal</span>
+                        </div>
+                    </div>
+                    <h1>Brands that look as good as your business.</h1>
+                    <p class="lede">I'm Fazal, a UI designer and web developer. I design the logo, the visuals and the website, so customers see one confident brand wherever they find you.</p>
+                    <div class="actions">
+                        <a class="btn btn-primary" href="#work"><span>See the work</span></a>
+                        <a class="btn btn-ghost" href="https://wa.me/923132589676?text=Hi%20Fazal%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener"><span>Message on WhatsApp</span></a>
+                    </div>
+                    <ul class="chips">
+                        <li style="--c:#E5177B">Websites</li>
+                        <li style="--c:#FFD21F">Posters</li>
+                        <li style="--c:#0A3CE6">Logos</li>
+                        <li style="--c:#0E8A4B">Social media</li>
+                    </ul>
+                    <p class="script">Designing brands, creating impact<svg viewBox="0 0 80 40" aria-hidden="true"><path d="M4 8c24 0 42 4 52 18M56 26l-13-2M56 26l-3-13"/></svg></p>
+                </div>
+                <div class="stage-wrap">
+                    <span class="sticker s1">Your vision, our design</span>
+                    <span class="sticker s2">Now booking</span>
+                    <div class="stage" id="stage">
+                        <div class="layer after">
+                            <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="After: a refined Nook Coffee Roasters logo on espresso brown with a copper cup mark">
             <rect width="400" height="500" fill="#17110D"/>
             <circle cx="330" cy="60" r="200" fill="#E9A15E" opacity=".09"/>
             <use href="#nookMark" x="229" y="116" width="132" height="132"/>
@@ -638,10 +106,10 @@ body{overflow-x:clip}
             <circle cx="310" cy="430" r="12" fill="#B8622B"/>
             <circle cx="340" cy="430" r="12" fill="#3A2418" stroke="#F6EBDD" stroke-opacity=".35"/>
           </svg>
-          <span class="tag">After</span>
-        </div>
-        <div class="layer before">
-          <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Before: a generic clip-art coffee cup with a plain Times New Roman name">
+                            <span class="tag">After</span>
+                        </div>
+                        <div class="layer before">
+                            <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Before: a generic clip-art coffee cup with a plain Times New Roman name">
             <rect width="400" height="500" fill="#ECE9E3"/>
             <g transform="translate(88 168) scale(.92)">
               <ellipse cx="0" cy="62" rx="72" ry="11" fill="#cfc9be"/>
@@ -654,89 +122,94 @@ body{overflow-x:clip}
             <text x="100" y="330" text-anchor="middle" font-family="'Comic Sans MS','Comic Neue',cursive" font-size="14" fill="#444">~ best coffee in town! ~</text>
             <text x="100" y="440" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#7a7a7a">Open 7 days | Call now</text>
           </svg>
-          <span class="tag">Before</span>
+                            <span class="tag">Before</span>
+                        </div>
+                        <svg class="divider" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><line id="divLine" x1="60" y1="0" x2="40" y2="100"/></svg>
+                        <div class="knob" id="knob" role="slider" tabindex="0" aria-label="Compare before and after" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg>
+                        </div>
+                    </div>
+                    <p class="stage-note">Drag the divider to compare. A concept rebrand for a coffee shop.</p>
+                </div>
+            </div>
+        </section>
+        <div class="band-wrap" aria-hidden="true">
+            <div class="band">
+                <div class="band-track">
+                    <div class="band-grp"><span>Web design and development</span><span>Graphic design</span><span>UI/UX design</span><span>Brand identity</span><span>Social media creatives</span><span>Logo and marketing materials</span></div>
+                    <div class="band-grp"><span>Web design and development</span><span>Graphic design</span><span>UI/UX design</span><span>Brand identity</span><span>Social media creatives</span><span>Logo and marketing materials</span></div>
+                </div>
+            </div>
         </div>
-        <svg class="divider" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><line id="divLine" x1="60" y1="0" x2="40" y2="100"/></svg>
-        <div class="knob" id="knob" role="slider" tabindex="0" aria-label="Compare before and after" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg>
-        </div>
-      </div>
-      <p class="stage-note">Drag the divider to compare. A concept rebrand for a coffee shop.</p>
-    </div>
-  </div>
-</section>
-
-<div class="band-wrap" aria-hidden="true"><div class="band"><div class="band-track"><div class="band-grp"><span>Web design and development</span><span>Graphic design</span><span>UI/UX design</span><span>Brand identity</span><span>Social media creatives</span><span>Logo and marketing materials</span></div><div class="band-grp"><span>Web design and development</span><span>Graphic design</span><span>UI/UX design</span><span>Brand identity</span><span>Social media creatives</span><span>Logo and marketing materials</span></div></div></div></div>
-
-<section class="land" id="landscape">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2>Landscape posters</h2>
-      <p>Wide designs for website banners, cover images and screens.</p>
-    </div>
-    <!-- To add another landscape poster: save it in the picture folder, then copy the <div class="mat"> block inside .feature
+        <section class="land" id="landscape">
+            <div class="wrap">
+                <div class="sec-head">
+                    <h2>Landscape posters</h2>
+                    <p>Wide designs for website banners, cover images and screens.</p>
+                </div>
+                <!-- To add another landscape poster: save it in the picture folder, then copy the <div class="mat"> block inside .feature
          and change the file name and data-title. The gallery picks it up automatically. -->
-    <div class="land-grid">
-      <div class="feature">
-      <span class="note">Portfolio and business websites, now available</span>
-      <div class="mat"><button class="poster-btn" type="button" data-open data-title="Websites that grow your business" aria-label="View the websites poster full size"><img src="./picture/Turtle Beach Huts Website Showcase.png" alt="BrandCraft by Fazal landscape poster: websites that grow your business, with laptop, phone and tablet mockups, a service list and contact details" width="1536" height="1024" loading="lazy"></button></div>
-      <div class="feature-cap">
-        <div><h3>Websites that grow your business</h3><p>Landscape poster for portfolio and business website packages. Tap the poster to enlarge it.</p></div>
-        <a class="btn btn-hot btn-sm" href="https://wa.me/923012292471?text=Hi%20Fazal%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20a%20poster%20or%20website.%20Can%20you%20send%20a%20quote%3F" target="_blank" rel="noopener"><span>Order a website</span></a>
-      </div>
-    </div>
-      <div class="land-side">
-        <aside class="spec">
-          <h3>Good for</h3>
-          <ul>
-            <li>Website banners and hero images</li>
-            <li>Facebook and YouTube covers</li>
-            <li>Screens, TVs and presentations</li>
-            <li>Wide print banners</li>
-          </ul>
-          <p class="fmt">Wide 3:2 format, 1536 &times; 1024 pixels</p>
-        </aside>
-        <a class="slot" href="https://wa.me/923012292471?text=Hi%20Fazal%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20a%20landscape%20poster.%20Can%20you%20send%20a%20quote%3F" target="_blank" rel="noopener"><b>Your landscape poster could be here</b><span>Message me what you need</span></a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="sec" id="work" style="padding-top:0">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2>Selected work</h2>
-      <p>Posters, websites, brand and UI work. Concept projects are marked, and real client projects go here as they ship.</p>
-    </div>
-
-    <h3 class="sub">Brand posters</h3>
-    <!-- To add a poster: save the image in the picture folder, copy one <figure class="tile pp ..."> block below,
+                <div class="land-grid">
+                    <div class="feature">
+                        <span class="note">Portfolio and business websites, now available</span>
+                        <div class="mat"><button class="poster-btn" type="button" data-open data-title="Websites that grow your business" aria-label="View the websites poster full size"><img src="./picture/Turtle Beach Huts Website Showcase.png" alt="BrandCraft by Fazal landscape poster: websites that grow your business, with laptop, phone and tablet mockups, a service list and contact details" width="1536" height="1024" loading="lazy"></button></div>
+                        <div class="feature-cap">
+                            <div>
+                                <h3>Websites that grow your business</h3>
+                                <p>Landscape poster for portfolio and business website packages. Tap the poster to enlarge it.</p>
+                            </div>
+                            <a class="btn btn-hot btn-sm" href="https://wa.me/923132589676?text=Hi%20Fazal%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20a%20poster%20or%20website.%20Can%20you%20send%20a%20quote%3F" target="_blank" rel="noopener"><span>Order a website</span></a>
+                        </div>
+                    </div>
+                    <div class="land-side">
+                        <aside class="spec">
+                            <h3>Good for</h3>
+                            <ul>
+                                <li>Website banners and hero images</li>
+                                <li>Facebook and YouTube covers</li>
+                                <li>Screens, TVs and presentations</li>
+                                <li>Wide print banners</li>
+                            </ul>
+                            <p class="fmt">Wide 3:2 format, 1536 &times; 1024 pixels</p>
+                        </aside>
+                        <a class="slot" href="https://wa.me/923132589676?text=Hi%20Fazal%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20a%20landscape%20poster.%20Can%20you%20send%20a%20quote%3F" target="_blank" rel="noopener"><b>Your landscape poster could be here</b><span>Message me what you need</span></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="sec" id="work" style="padding-top:0">
+            <div class="wrap">
+                <div class="sec-head">
+                    <h2>Selected work</h2>
+                    <p>Posters, websites, brand and UI work. Concept projects are marked, and real client projects go here as they ship.</p>
+                </div>
+                <h3 class="sub">Brand posters</h3>
+                <!-- To add a poster: save the image in the picture folder, copy one <figure class="tile pp ..."> block below,
          then change the file name, the title text and the data-title. The gallery picks it up automatically. -->
-    <div class="poster-row">
-      <figure class="tile pp pp-blue">
-        <div class="mat"><button class="poster-btn" type="button" data-open data-title="Brands that inspire, blue edition" aria-label="View Brands that inspire, blue edition full size"><img src="./picture/Brands inspir.jfif" alt="BrandCraft by Fazal poster in blue and pink: we design brands that inspire, with a service list and contact details" width="1024" height="1536" loading="lazy"></button></div>
-        <figcaption><b>Brands that inspire, blue edition</b><span>Graphic design and brand identity</span></figcaption>
-      </figure>
-      <figure class="tile pp pp-blue">
-        <div class="mat"><button class="poster-btn" type="button" data-open data-title="Brands that inspire, blue edition" aria-label="View Brands that inspire, blue edition full size"><img src="./picture/BrandCraft by Fazal_ Creative Design Showcase.png" alt="BrandCraft by Fazal poster in blue and pink: we design brands that inspire, with a service list and contact details" width="1024" height="1536" loading="lazy"></button></div>
-        <figcaption><b>Brands that inspire, blue edition</b><span>Graphic design and brand identity</span></figcaption>
-      </figure>
-      <figure class="tile pp pp-green">
-        <div class="mat"><button class="poster-btn" type="button" data-open data-title="Brands that inspire, green edition" aria-label="View Brands that inspire, green edition full size"><img src="./picture/Brands Insire.jpeg" alt="BrandCraft by Fazal poster in green: we design brands that inspire, with a service list and contact details" width="1024" height="1536" loading="lazy"></button></div>
-        <figcaption><b>Brands that inspire, green edition</b><span>Graphic design and brand identity</span></figcaption>
-      </figure>
-      <aside class="cta-card">
-        <h3>Need a poster like these?</h3>
-        <p>Send your business name and what you sell. I'll reply with a design direction and a quote.</p>
-        <a class="btn btn-hot" href="https://wa.me/923012292471?text=Hi%20Fazal%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20a%20poster%20or%20website.%20Can%20you%20send%20a%20quote%3F" target="_blank" rel="noopener"><span>Message on WhatsApp</span></a>
-      </aside>
-    </div>
-
-    <h3 class="sub">Concept projects</h3>
-    <div class="work-grid">
-      <figure class="tile">
-        <div class="art">
-          <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Nook Coffee identity: coffee bag, business card and colour palette">
+                <div class="poster-row">
+                    <figure class="tile pp pp-blue">
+                        <div class="mat"><button class="poster-btn" type="button" data-open data-title="Brands that inspire, blue edition" aria-label="View Brands that inspire, blue edition full size"><img src="./picture/Brands inspir.jfif" alt="BrandCraft by Fazal poster in blue and pink: we design brands that inspire, with a service list and contact details" width="1024" height="1536" loading="lazy"></button></div>
+                        <figcaption><b>Brands that inspire, blue edition</b><span>Graphic design and brand identity</span></figcaption>
+                    </figure>
+                    <figure class="tile pp pp-blue">
+                        <div class="mat"><button class="poster-btn" type="button" data-open data-title="Brands that inspire, blue edition" aria-label="View Brands that inspire, blue edition full size"><img src="./picture/BrandCraft by Fazal_ Creative Design Showcase.png" alt="BrandCraft by Fazal poster in blue and pink: we design brands that inspire, with a service list and contact details" width="1024" height="1536" loading="lazy"></button></div>
+                        <figcaption><b>Brands that inspire, blue edition</b><span>Graphic design and brand identity</span></figcaption>
+                    </figure>
+                    <figure class="tile pp pp-green">
+                        <div class="mat"><button class="poster-btn" type="button" data-open data-title="Brands that inspire, green edition" aria-label="View Brands that inspire, green edition full size"><img src="./picture/Brands Insire.jpeg" alt="BrandCraft by Fazal poster in green: we design brands that inspire, with a service list and contact details" width="1024" height="1536" loading="lazy"></button></div>
+                        <figcaption><b>Brands that inspire, green edition</b><span>Graphic design and brand identity</span></figcaption>
+                    </figure>
+                    <aside class="cta-card">
+                        <h3>Need a poster like these?</h3>
+                        <p>Send your business name and what you sell. I'll reply with a design direction and a quote.</p>
+                        <a class="btn btn-hot" href="https://wa.me/923132589676?text=Hi%20Fazal%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20a%20poster%20or%20website.%20Can%20you%20send%20a%20quote%3F" target="_blank" rel="noopener"><span>Message on WhatsApp</span></a>
+                    </aside>
+                </div>
+                <h3 class="sub">Concept projects</h3>
+                <div class="work-grid">
+                    <figure class="tile">
+                        <div class="art">
+                            <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Nook Coffee identity: coffee bag, business card and colour palette">
             <rect width="400" height="300" fill="#EADBC6"/>
             <ellipse cx="150" cy="266" rx="86" ry="9" fill="#17110D" opacity=".16"/>
             <path d="M84 62 L100 40 H200 L216 62 V254 H84 Z" fill="#17110D"/>
@@ -757,13 +230,12 @@ body{overflow-x:clip}
             <circle cx="318" cy="232" r="11" fill="#E9A15E"/>
             <circle cx="346" cy="232" r="11" fill="#F6EBDD" stroke="#17110D" stroke-opacity=".2"/>
           </svg>
-        </div>
-        <figcaption><b>Nook Coffee <span class="chip">Concept</span></b><span>Logo, packaging and palette</span></figcaption>
-      </figure>
-
-      <figure class="tile">
-        <div class="art">
-          <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Finly banking app: a phone screen with a balance, a chart and recent transactions">
+                        </div>
+                        <figcaption><b>Nook Coffee <span class="chip">Concept</span></b><span>Logo, packaging and palette</span></figcaption>
+                    </figure>
+                    <figure class="tile">
+                        <div class="art">
+                            <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Finly banking app: a phone screen with a balance, a chart and recent transactions">
             <rect width="400" height="300" fill="url(#gBlueBg)"/>
             <circle cx="50" cy="30" r="130" fill="#fff" opacity=".06"/>
             <g transform="translate(140 22)">
@@ -787,13 +259,12 @@ body{overflow-x:clip}
               <text x="44" y="21" text-anchor="middle" class="f-b" font-size="13" font-weight="600" fill="#0E8A4B">+12.4%</text>
             </g>
           </svg>
-        </div>
-        <figcaption><b>Finly <span class="chip">Concept</span></b><span>UI/UX for a banking app</span></figcaption>
-      </figure>
-
-      <figure class="tile">
-        <div class="art">
-          <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Aster Dental website: a browser window with a headline, booking button and tooth illustration">
+                        </div>
+                        <figcaption><b>Finly <span class="chip">Concept</span></b><span>UI/UX for a banking app</span></figcaption>
+                    </figure>
+                    <figure class="tile">
+                        <div class="art">
+                            <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Aster Dental website: a browser window with a headline, booking button and tooth illustration">
             <rect width="400" height="300" fill="#DDF3EC"/>
             <g transform="translate(46 40)">
               <rect width="308" height="206" rx="12" fill="#fff"/>
@@ -814,13 +285,12 @@ body{overflow-x:clip}
               <path d="M226 106Q238 98 250 106Q260 114 254 134Q250 152 244 142Q240 130 238 130Q236 130 232 142Q226 152 222 134Q216 114 226 106Z" fill="#fff"/>
             </g>
           </svg>
-        </div>
-        <figcaption><b>Aster Dental <span class="chip">Concept</span></b><span>Website design and development</span></figcaption>
-      </figure>
-
-      <figure class="tile">
-        <div class="art">
-          <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Luma social media kit: three matching post templates in pink, white and violet">
+                        </div>
+                        <figcaption><b>Aster Dental <span class="chip">Concept</span></b><span>Website design and development</span></figcaption>
+                    </figure>
+                    <figure class="tile">
+                        <div class="art">
+                            <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Luma social media kit: three matching post templates in pink, white and violet">
             <rect width="400" height="300" fill="#EEE6FF"/>
             <g transform="translate(46 104) rotate(-6)">
               <rect width="98" height="98" rx="10" fill="url(#gLuma)"/>
@@ -840,696 +310,605 @@ body{overflow-x:clip}
             </g>
             <rect x="150" y="196" width="104" height="8" rx="4" fill="#3A1A78" opacity=".12"/>
           </svg>
+                        </div>
+                        <figcaption><b>Luma <span class="chip">Concept</span></b><span>Social media design kit</span></figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+        <div class="mq" aria-hidden="true">
+            <div><span>Websites</span><span>Logos</span><span>Posters</span><span>Branding</span><span>UI/UX</span><span>Data entry</span><span>Websites</span><span>Logos</span><span>Posters</span><span>Branding</span><span>UI/UX</span><span>Data entry</span><span>Websites</span><span>Logos</span><span>Posters</span><span>Branding</span><span>UI/UX</span><span>Data entry</span><span>Websites</span><span>Logos</span><span>Posters</span><span>Branding</span><span>UI/UX</span><span>Data entry</span></div>
         </div>
-        <figcaption><b>Luma <span class="chip">Concept</span></b><span>Social media design kit</span></figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
-
-<section class="services" id="services">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2>What I design and build</h2>
-      <p>Six services from one designer. Hire me for a single piece or for the whole brand.</p>
-    </div>
-    <ul class="svc-list">
-      <li class="svc">
-        <span class="ico" style="--g1:#0A3CE6;--g2:#4B7BFF"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg></span>
-        <h3>Web design and development</h3>
-        <p>Modern, responsive websites that load fast and work on every screen.<span class="deliv">Landing pages, business sites, portfolios</span></p>
-      </li>
-      <li class="svc">
-        <span class="ico" style="--g1:#E5177B;--g2:#FF5DA6"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/></svg></span>
-        <h3>Graphic design</h3>
-        <p>Stunning visuals that communicate your brand at a glance.<span class="deliv">Posters, banners, ads, flyers</span></p>
-      </li>
-      <li class="svc">
-        <span class="ico" style="--g1:#FF8A00;--g2:#FFB000"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 9h16M9 9v12"/></svg></span>
-        <h3>UI/UX design</h3>
-        <p>User-centred interfaces designed around how your customers actually move through them.<span class="deliv">Wireframes, prototypes, UI kits</span></p>
-      </li>
-      <li class="svc">
-        <span class="ico" style="--g1:#3C9D1F;--g2:#7BC41E"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6-4.5-4.2 6.1-.7z"/></svg></span>
-        <h3>Brand identity design</h3>
-        <p>A strong, memorable identity: logo, colours and type that hold together everywhere.<span class="deliv">Logo system, colour and type, brand guidelines</span></p>
-      </li>
-      <li class="svc">
-        <span class="ico" style="--g1:#7B2FF2;--g2:#B45CFF"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg></span>
-        <h3>Social media creative design</h3>
-        <p>Eye-catching designs that give your posts a consistent look and boost engagement.<span class="deliv">Post templates, story sets, campaign visuals</span></p>
-      </li>
-      <li class="svc">
-        <span class="ico" style="--g1:#F5A800;--g2:#FFCB2B"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg></span>
-        <h3>Logo and marketing materials</h3>
-        <p>Professional designs for the things customers hold in their hands.<span class="deliv">Logos, business cards, brochures, packaging</span></p>
-      </li>
-    </ul>
-  </div>
-</section>
-
-<section class="sec" id="why" style="padding-bottom:clamp(30px,5vw,60px)">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2>Why work with BrandCraft</h2>
-      <p>Four things you get on every project, big or small.</p>
-    </div>
-    <ul class="why-grid">
-      <li style="--c:#FFD21F"><span class="wi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg></span><h3>Creative ideas</h3><p>Your idea turned into a design that stands out.</p></li>
-      <li style="--c:#FF7AB8"><span class="wi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/></svg></span><h3>Modern design</h3><p>Clean, unique and professional on every screen.</p></li>
-      <li style="--c:#8FB0FF"><span class="wi"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></span><h3>Brand impact</h3><p>Visuals that make people remember your name.</p></li>
-      <li style="--c:#9BE070"><span class="wi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-8M12 20V5M19 20v-9"/></svg></span><h3>Result driven</h3><p>Designs built to bring you real customers.</p></li>
-    </ul>
-  </div>
-</section>
-
-<section class="sec" id="packages">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2>Packages, from a logo to a full brand</h2>
-      <p>Pick a starting point. Every project is quoted around your business, so message me for the price.</p>
-    </div>
-    <div class="pkg-grid">
-      <article class="pkg">
-        <h3>Starter</h3>
-        <p class="for">For new businesses that need a logo and a clean start.</p>
-        <ul>
-          <li>3 logo concepts</li>
-          <li>2 rounds of revisions</li>
-          <li>Colour palette and font pairing</li>
-          <li>Files for print and web</li>
-        </ul>
-        <a class="btn btn-ghost" href="https://wa.me/923012292471?text=Hi%20Fazal%2C%20I%27d%20like%20a%20quote%20for%20the%20Starter%20package." target="_blank" rel="noopener"><span>Ask for a quote</span></a>
-      </article>
-      <article class="pkg">
-        <h3>Growth</h3>
-        <p class="for">For businesses that want to look consistent online and in print.</p>
-        <ul>
-          <li>Everything in Starter</li>
-          <li>Brand guidelines (PDF)</li>
-          <li>10 social media templates</li>
-          <li>Business card and letterhead</li>
-        </ul>
-        <a class="btn btn-ghost" href="https://wa.me/923012292471?text=Hi%20Fazal%2C%20I%27d%20like%20a%20quote%20for%20the%20Growth%20package." target="_blank" rel="noopener"><span>Ask for a quote</span></a>
-      </article>
-      <article class="pkg pkg-premium">
-        <span class="badge">Most complete</span>
-        <h3>Premium</h3>
-        <p class="for">A complete brand and website, designed together from day one.</p>
-        <ul>
-          <li>Everything in Growth</li>
-          <li>Website design and development</li>
-          <li>UI kit and mobile layouts</li>
-          <li>Launch graphics for social media</li>
-          <li>Support after handover</li>
-        </ul>
-        <a class="btn btn-hot" href="https://wa.me/923012292471?text=Hi%20Fazal%2C%20I%27d%20like%20a%20quote%20for%20the%20Premium%20package." target="_blank" rel="noopener"><span>Ask for a quote</span></a>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="sec" id="process" style="padding-top:clamp(40px,6vw,72px)">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2>How a project runs</h2>
-      <p>Four steps, and you see progress at every one.</p>
-    </div>
-    <ol class="steps">
-      <li><span class="n"><b>1</b></span><h3>Discover</h3><p>A short call about your business, your customers and the brands you compete with.</p></li>
-      <li><span class="n"><b>2</b></span><h3>Concept</h3><p>Mood boards and first directions, so we agree on the look before details.</p></li>
-      <li><span class="n"><b>3</b></span><h3>Refine</h3><p>You give feedback, I polish the chosen direction until it's right.</p></li>
-      <li><span class="n"><b>4</b></span><h3>Deliver</h3><p>Final files, guidelines and help launching, ready for print and screens.</p></li>
-    </ol>
-  </div>
-</section>
-<section class="sec" id="palette" style="padding-top:clamp(30px,5vw,60px)">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2>The BrandCraft palette</h2>
-      <p>The colours behind the logo and posters. Tap a swatch to copy its code.</p>
-    </div>
-    <ul class="pal">
-      <li><button class="sw" type="button" data-hex="#E5177B" style="--c:#E5177B;--t:#fff"><span><b>Hot pink</b>#E5177B<em>Tap to copy</em></span></button></li>
-      <li><button class="sw" type="button" data-hex="#FFD21F" style="--c:#FFD21F;--t:#0B1233"><span><b>Sunshine yellow</b>#FFD21F<em>Tap to copy</em></span></button></li>
-      <li><button class="sw" type="button" data-hex="#0A3CE6" style="--c:#0A3CE6;--t:#fff"><span><b>Royal blue</b>#0A3CE6<em>Tap to copy</em></span></button></li>
-      <li><button class="sw" type="button" data-hex="#0E8A4B" style="--c:#0E8A4B;--t:#fff"><span><b>Fresh green</b>#0E8A4B<em>Tap to copy</em></span></button></li>
-      <li><button class="sw" type="button" data-hex="#060B2E" style="--c:#060B2E;--t:#fff"><span><b>Midnight</b>#060B2E<em>Tap to copy</em></span></button></li>
-    </ul>
-  </div>
-</section>
-
-<section class="sec" id="share" style="padding-top:clamp(30px,5vw,60px)">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2>Share and save</h2>
-      <p>Drop in your logo, photos or any file, and jot down notes about your project. Everything is kept in your own browser, so it is still here when you come back.</p>
-    </div>
-    <div class="share-grid">
-      <div class="scard" style="--c:#E5177B">
-        <h3>Drop your files</h3>
-        <p>Drag files onto the box, or tap it to choose. Up to 50 MB each.</p>
-        <label class="drop" id="drop">
+        <section class="me" id="me"><svg class="melogo" viewBox="0 -4 82 66" aria-hidden="true"><path fill="#2F6BFF" d="M2 4H14V52H2Z M14 27 34 4H49L26 31Z M20 33 49 52H34L14 40Z"/><path fill="#fff" d="M54 4H80V15H66V23H77V33H66V52H54Z"/><path class="slash" stroke="#E5177B" stroke-width="3" fill="none" stroke-linecap="round" d="M0 57 63 1"/></svg>
+            <h2 class="myname">Fazal Ul Rehman</h2>
+            <p>Designer and founder of BrandCraft by Fazal</p><a class="btn btn-hot" href="https://wa.me/923132589676" target="_blank" rel="noopener"><span>Chat with Fazal</span></a></section>
+        <section class="reel" id="gallery">
+            <div class="wrap">
+                <h2>3D gallery</h2>
+                <p>Drag to spin. Tap a poster to open it.</p>
+                <div class="ringbox"><i class="floor" aria-hidden="true"></i><button type="button" class="rbtn" data-d="-1" aria-label="Previous poster">&#8249;</button><button type="button" class="rbtn nx" data-d="1" aria-label="Next poster">&#8250;</button>
+                    <div class="ring">
+                        <a href="images/g1.jpg" target="_blank"><img src="images/g1.jpg" alt="Poster 1" draggable="false"></a>
+                        <a href="images/g2.jpg" target="_blank"><img src="images/g2.jpg" alt="Poster 2" draggable="false"></a>
+                        <a href="images/g3.jpg" target="_blank"><img src="images/g3.jpg" alt="Poster 3" draggable="false"></a>
+                        <a href="images/g4.jpg" target="_blank"><img src="images/g4.jpg" alt="Poster 4" draggable="false"></a>
+                        <a href="images/g5.jpg" target="_blank"><img src="images/g5.jpg" alt="Poster 5" draggable="false"></a>
+                        <a href="images/g6.jpg" target="_blank"><img src="images/g6.jpg" alt="Poster 6" draggable="false"></a>
+                        <a href="images/g7.jpg" target="_blank"><img src="images/g7.jpg" alt="Poster 7" draggable="false"></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="sec" id="projects">
+            <div class="wrap">
+                <h2 class="rv">My projects</h2>
+                <article class="pj rv">
+                    <a class="pj-img" href="https://behancedesign.vercel.app/" target="_blank" rel="noopener"><img src="images/g4.jpg" alt="BrandCraft portfolio" loading="lazy"></a>
+                    <div>
+                        <h3>BrandCraft portfolio</h3>
+                        <p>My creative portfolio with services and design work.</p>
+                        <p class="tags"><span>Portfolio</span><span>Responsive</span></p><a class="btn btn-primary btn-sm" href="https://behancedesign.vercel.app/" target="_blank" rel="noopener"><span>Visit website</span></a></div>
+                </article>
+                <article class="pj rv">
+                    <a class="pj-img" href="https://turtlebeachhuts.vercel.app/" target="_blank" rel="noopener"><img src="images/g7.jpg" alt="Turtle Beach Huts" loading="lazy"></a>
+                    <div>
+                        <h3>Turtle Beach Huts</h3>
+                        <p>Beach hut booking website with packages, gallery and login.</p>
+                        <p class="tags"><span>Booking</span><span>Firebase</span><span>WhatsApp</span></p><a class="btn btn-primary btn-sm" href="https://turtlebeachhuts.vercel.app/" target="_blank" rel="noopener"><span>Visit website</span></a></div>
+                </article>
+                <article class="pj rv">
+                    <a class="pj-img" href="https://samwo.vercel.app/" target="_blank" rel="noopener"><img src="./images/Creative Portfolio Website Design Inspiration _ Modern Web Designer UI UX Portfolio.jfif" alt="SAMWO portfolio" loading="lazy"></a>
+                    <div>
+                        <h3>SAMWO NON-PROFIT ORGANIZATION</h3>
+                        <p>Service is our purpose. Community is our work.</p>
+                        <p class="tags"><span>Portfolio</span><span>Responsive</span></p><a class="btn btn-primary btn-sm" href="https://samwo.vercel.app/" target="_blank" rel="noopener"><span>Visit website</span></a></div>
+                </article>
+                <article class="pj rv">
+                    <a class="pj-img" href="https://najiha.vercel.app/" target="_blank" rel="noopener"><img src="./images/E-commerce.jfif" alt="E-commerce" loading="lazy"></a>
+                    <div>
+                        <h3>Najiha E-Commerce Websites</h3>
+                        <p>An e-commerce website is an online store where businesses sell products or services directly to buyers over the internet, handling product browsing, shopping carts, digital payments, and order fulfillment in one place</p>
+                        <p class="tags"><span>Booking</span><span>Firebase</span><span>WhatsApp</span></p><a class="btn btn-primary btn-sm" href="https://najiha.vercel.app/" target="_blank" rel="noopener"><span>Visit website</span></a></div>
+                </article>
+                <article class="pj rv">
+                    <a class="pj-img" href="https://clinic-website-gold-sigma.vercel.app/" target="_blank" rel="noopener"><img src="./images/Modern Dermatology Clinic Website Design _ LifeSecure Skin Clinic UI Inspiration.jfif" alt="Clinic website" loading="lazy"></a>
+                    <div>
+                        <h3>Modern Dermatology Clinic Website Design</h3>
+                        <p>Premium dermatology clinic website design featuring realistic healthcare visuals, appointment booking system, clean medical branding, patient-focused UX, and modern light-blue aesthetics. Perfect inspiration for skin clinics, hospitals,
+                            dermatologists, healthcare startups, and medical website designers.</p>
+                        <p class="tags"><span>Portfolio</span><span>Responsive</span></p><a class="btn btn-primary btn-sm" href="https://clinic-website-gold-sigma.vercel.app/" target="_blank" rel="noopener"><span>Visit website</span></a></div>
+                </article>
+                <article class="pj rv">
+                    <a class="pj-img" href="https://fazalschool.vercel.app/" target="_blank" rel="noopener"><img src="./images/School Management System Website Design _ SchulFlow.jfif" alt="School Management system" loading="lazy"></a>
+                    <div>
+                        <h3>School Management System Website Design</h3>
+                        <p>Discover SchulFlow, a modern school ERP website UI concept designed to make school administration smarter and more efficient. Featuring a vibrant yellow-and-navy color palette, intuitive dashboard previews, student and teacher
+                            management, attendance tracking, fee management, and academic reports. Save this design for inspiration for your next education website, school ERP platform, or SaaS dashboard project.</p>
+                        <p class="tags"><span>Portfolio</span><span>Responsive</span></p><a class="btn btn-primary btn-sm" href="https://fazalschool.vercel.app/" target="_blank" rel="noopener"><span>Visit website</span></a></div>
+                </article>
+            </div>
+        </section>
+        <section class="sec" id="types">
+            <div class="wrap">
+                <h2>Projects we can do for you</h2>
+                <p>Some pictures show our work and others are sample designs. Choose one and send us a message.</p>
+                <div class="fbar tbar"><button type="button" class="on" data-t="all">All</button><button type="button" data-t="web">Websites</button><button type="button" data-t="system">Management and booking</button><button type="button" data-t="design">Design</button></div>
+                <div class="tys">
+                    <article class="ty" data-g="web">
+                        <a href="images/food.jpg" target="_blank" aria-label="View the full food ordering design"><img src="images/food.jpg" alt="Sample website design for online food ordering" loading="lazy"></a>
+                        <div>
+                            <h3>Online food ordering</h3>
+                            <p>Customers browse your menu and order from their phones.</p>
+                            <ul>
+                                <li>Food menu</li>
+                                <li>Cart</li>
+                                <li>WhatsApp orders</li>
+                            </ul><a class="btn btn-hot btn-sm" href="https://wa.me/923132589676?text=Hi%20Fazal%2C%20I%20am%20interested%20in%20a%20Online%20food%20ordering.%20I%20need%3A%20Food%20menu%2C%20Cart%2C%20WhatsApp%20orders.%20Please%20share%20the%20price%20and%20time%20needed."
+                                target="_blank" rel="noopener"><span>Ask on WhatsApp</span></a></div>
+                    </article>
+                    <article class="ty" data-g="system"><img src="images/pos.svg" alt="Sample design of a inventory and billing" loading="lazy">
+                        <div>
+                            <h3>Inventory and billing</h3>
+                            <p>Track stock and print bills for your shop.</p>
+                            <ul>
+                                <li>Stock list</li>
+                                <li>Invoices</li>
+                                <li>Sales reports</li>
+                            </ul><a class="btn btn-hot btn-sm" href="https://wa.me/923132589676?text=Hi%20Fazal%2C%20I%20am%20interested%20in%20a%20Inventory%20and%20billing.%20I%20need%3A%20Stock%20list%2C%20Invoices%2C%20Sales%20reports.%20Please%20share%20the%20price%20and%20time%20needed."
+                                target="_blank" rel="noopener"><span>Ask on WhatsApp</span></a></div>
+                    </article>
+                    <article class="ty" data-g="web">
+                        <a href="images/estate.jpg" target="_blank" aria-label="View the full real estate design"><img src="images/estate.jpg" alt="Sample real estate website design" loading="lazy"></a>
+                        <div>
+                            <h3>Real estate website</h3>
+                            <p>List properties with photos and receive enquiries.</p>
+                            <ul>
+                                <li>Property list</li>
+                                <li>Search</li>
+                                <li>Enquiry form</li>
+                            </ul><a class="btn btn-hot btn-sm" href="https://wa.me/923132589676?text=Hi%20Fazal%2C%20I%20am%20interested%20in%20a%20Real%20estate%20website.%20I%20need%3A%20Property%20list%2C%20Search%2C%20Enquiry%20form.%20Please%20share%20the%20price%20and%20time%20needed."
+                                target="_blank" rel="noopener"><span>Ask on WhatsApp</span></a></div>
+                    </article>
+                    <article class="ty" data-g="system">
+                        <a href="images/gym.jpg" target="_blank" aria-label="View the full gym management picture"><img src="images/gym.jpg" alt="Sample gym membership management app" loading="lazy"></a>
+                        <div>
+                            <h3>Gym management</h3>
+                            <p>Manage members, packages and fee records.</p>
+                            <ul>
+                                <li>Members</li>
+                                <li>Packages</li>
+                                <li>Fee records</li>
+                            </ul><a class="btn btn-hot btn-sm" href="https://wa.me/923132589676?text=Hi%20Fazal%2C%20I%20am%20interested%20in%20a%20Gym%20management.%20I%20need%3A%20Members%2C%20Packages%2C%20Fee%20records.%20Please%20share%20the%20price%20and%20time%20needed."
+                                target="_blank" rel="noopener"><span>Ask on WhatsApp</span></a></div>
+                    </article>
+                    <article class="ty" data-g="system"><img src="images/ai.svg" alt="Sample design of a ai chat web app" loading="lazy">
+                        <div>
+                            <h3>AI chat web app</h3>
+                            <p>A chat assistant inside your own website.</p>
+                            <ul>
+                                <li>Chat screen</li>
+                                <li>User login</li>
+                                <li>Admin dashboard</li>
+                            </ul><a class="btn btn-hot btn-sm" href="https://wa.me/923132589676?text=Hi%20Fazal%2C%20I%20am%20interested%20in%20a%20AI%20chat%20web%20app.%20I%20need%3A%20Chat%20screen%2C%20User%20login%2C%20Admin%20dashboard.%20Please%20share%20the%20price%20and%20time%20needed."
+                                target="_blank" rel="noopener"><span>Ask on WhatsApp</span></a></div>
+                    </article>
+                    <article class="ty" data-g="web"><img src="images/quiz.svg" alt="Sample design of a learning and quiz website" loading="lazy">
+                        <div>
+                            <h3>Learning and quiz website</h3>
+                            <p>Share lessons and let students test what they know.</p>
+                            <ul>
+                                <li>Lessons</li>
+                                <li>Quizzes</li>
+                                <li>Scores</li>
+                            </ul><a class="btn btn-hot btn-sm" href="https://wa.me/923132589676?text=Hi%20Fazal%2C%20I%20am%20interested%20in%20a%20Learning%20and%20quiz%20website.%20I%20need%3A%20Lessons%2C%20Quizzes%2C%20Scores.%20Please%20share%20the%20price%20and%20time%20needed."
+                                target="_blank" rel="noopener"><span>Ask on WhatsApp</span></a></div>
+                    </article>
+                    <article class="ty" data-g="web"><img src="images/landing.svg" alt="Sample design of a landing page" loading="lazy">
+                        <div>
+                            <h3>Landing page</h3>
+                            <p>One focused page to promote a product or offer.</p>
+                            <ul>
+                                <li>Fast loading</li>
+                                <li>Mobile friendly</li>
+                                <li>WhatsApp button</li>
+                            </ul><a class="btn btn-hot btn-sm" href="https://wa.me/923132589676?text=Hi%20Fazal%2C%20I%20am%20interested%20in%20a%20Landing%20page.%20I%20need%3A%20Fast%20loading%2C%20Mobile%20friendly%2C%20WhatsApp%20button.%20Please%20share%20the%20price%20and%20time%20needed."
+                                target="_blank" rel="noopener"><span>Ask on WhatsApp</span></a></div>
+                    </article>
+                    <article class="ty" data-g="design"><img src="images/g6.jpg" alt="BrandCraft poster shown for logo and brand identity" loading="lazy">
+                        <div>
+                            <h3>Logo and brand identity</h3>
+                            <p>A logo and colours that make your business easy to recognise.</p>
+                            <ul>
+                                <li>Logo design</li>
+                                <li>Brand colours</li>
+                                <li>Business cards</li>
+                            </ul><a class="btn btn-hot btn-sm" href="https://wa.me/923132589676?text=Hi%20Fazal%2C%20I%20am%20interested%20in%20Logo%20and%20brand%20identity.%20I%20need%3A%20Logo%20design%2C%20Brand%20colours%2C%20Business%20cards.%20Please%20share%20the%20price%20and%20time%20needed."
+                                target="_blank" rel="noopener"><span>Ask on WhatsApp</span></a></div>
+                    </article>
+                    <article class="ty" data-g="design"><img src="images/g2.jpg" alt="BrandCraft poster shown for graphic and poster design" loading="lazy">
+                        <div>
+                            <h3>Graphic and poster design</h3>
+                            <p>Posters and banners to promote your business.</p>
+                            <ul>
+                                <li>Posters</li>
+                                <li>Banners</li>
+                                <li>Visiting cards</li>
+                            </ul><a class="btn btn-hot btn-sm" href="https://wa.me/923132589676?text=Hi%20Fazal%2C%20I%20am%20interested%20in%20Graphic%20and%20poster%20design.%20I%20need%3A%20Posters%2C%20Banners%2C%20Visiting%20cards.%20Please%20share%20the%20price%20and%20time%20needed."
+                                target="_blank" rel="noopener"><span>Ask on WhatsApp</span></a></div>
+                    </article>
+                    <article class="ty" data-g="design"><img src="images/g5.jpg" alt="BrandCraft poster shown for social media design" loading="lazy">
+                        <div>
+                            <h3>Social media design</h3>
+                            <p>Posts that keep your pages looking consistent.</p>
+                            <ul>
+                                <li>Posts</li>
+                                <li>Covers</li>
+                                <li>Offer graphics</li>
+                            </ul><a class="btn btn-hot btn-sm" href="https://wa.me/923132589676?text=Hi%20Fazal%2C%20I%20am%20interested%20in%20Social%20media%20design.%20I%20need%3A%20Posts%2C%20Covers%2C%20Offer%20graphics.%20Please%20share%20the%20price%20and%20time%20needed."
+                                target="_blank" rel="noopener"><span>Ask on WhatsApp</span></a></div>
+                    </article>
+                    <article class="ty" data-g="design"><img src="images/g3.jpg" alt="BrandCraft poster shown for ui/ux design" loading="lazy">
+                        <div>
+                            <h3>UI/UX design</h3>
+                            <p>Clear screen designs for websites and apps.</p>
+                            <ul>
+                                <li>Website screens</li>
+                                <li>Mobile screens</li>
+                                <li>Easy navigation</li>
+                            </ul><a class="btn btn-hot btn-sm" href="https://wa.me/923132589676?text=Hi%20Fazal%2C%20I%20am%20interested%20in%20UI/UX%20design.%20I%20need%3A%20Website%20screens%2C%20Mobile%20screens%2C%20Easy%20navigation.%20Please%20share%20the%20price%20and%20time%20needed."
+                                target="_blank" rel="noopener"><span>Ask on WhatsApp</span></a></div>
+                    </article>
+                    <article class="ty" data-g="web"><img src="images/g1.jpg" alt="BrandCraft portfolio and featured projects poster" loading="lazy">
+                        <div>
+                            <h3>Portfolio website</h3>
+                            <p>Show your work, skills and contact details in one place.</p>
+                            <ul>
+                                <li>About me</li>
+                                <li>Project gallery</li>
+                                <li>Contact form</li>
+                            </ul><a class="btn btn-hot btn-sm" href="https://wa.me/923132589676?text=Hi%20Fazal%2C%20I%20am%20interested%20in%20a%20Portfolio%20website%20design.%20I%20would%20like%20these%20features%3A%20About%20me%2C%20Project%20gallery%2C%20Contact%20form.%20Please%20share%20the%20price%20and%20time%20needed."
+                                target="_blank" rel="noopener"><span>Ask on WhatsApp</span></a></div>
+                    </article>
+                    <article class="ty" data-g="web">
+                        <a href="images/shop.jpg" target="_blank" aria-label="View the full e-commerce design"><img src="images/shop.jpg" alt="Sample e-commerce website design for an online store" loading="lazy"></a>
+                        <div>
+                            <h3>E-commerce website</h3>
+                            <p>Sell your products online with a clear catalogue and ordering.</p>
+                            <ul>
+                                <li>Product pages</li>
+                                <li>Cart</li>
+                                <li>WhatsApp orders</li>
+                            </ul><a class="btn btn-hot btn-sm" href="https://wa.me/923132589676?text=Hi%20Fazal%2C%20I%20am%20interested%20in%20a%20E-commerce%20website%20design.%20I%20would%20like%20these%20features%3A%20Product%20pages%2C%20Cart%2C%20WhatsApp%20orders.%20Please%20share%20the%20price%20and%20time%20needed."
+                                target="_blank" rel="noopener"><span>Ask on WhatsApp</span></a></div>
+                    </article>
+                    <article class="ty" data-g="web">
+                        <a href="images/business.jpg" target="_blank" aria-label="View the full business website poster"><img src="images/business.jpg" alt="Sample poster for a small business website design" loading="lazy"></a>
+                        <div>
+                            <h3>Business website</h3>
+                            <p>Introduce your company and get enquiries from customers.</p>
+                            <ul>
+                                <li>Services</li>
+                                <li>About us</li>
+                                <li>Location and contact</li>
+                            </ul><a class="btn btn-hot btn-sm" href="https://wa.me/923132589676?text=Hi%20Fazal%2C%20I%20am%20interested%20in%20a%20Business%20website%20design.%20I%20would%20like%20these%20features%3A%20Services%2C%20About%20us%2C%20Location%20and%20contact.%20Please%20share%20the%20price%20and%20time%20needed."
+                                target="_blank" rel="noopener"><span>Ask on WhatsApp</span></a></div>
+                    </article>
+                    <article class="ty" data-g="system"><img src="images/restaurant.svg" alt="Sample design of a restaurant management" loading="lazy">
+                        <div>
+                            <h3>Restaurant management</h3>
+                            <p>Manage your menu, orders and tables from one dashboard.</p>
+                            <ul>
+                                <li>Digital menu</li>
+                                <li>Orders</li>
+                                <li>Daily sales</li>
+                            </ul><a class="btn btn-hot btn-sm" href="https://wa.me/923132589676?text=Hi%20Fazal%2C%20I%20am%20interested%20in%20a%20Restaurant%20management%20design.%20I%20would%20like%20these%20features%3A%20Digital%20menu%2C%20Orders%2C%20Daily%20sales.%20Please%20share%20the%20price%20and%20time%20needed."
+                                target="_blank" rel="noopener"><span>Ask on WhatsApp</span></a></div>
+                    </article>
+                    <article class="ty" data-g="system"><img src="images/school.svg" alt="Sample design of a school management" loading="lazy">
+                        <div>
+                            <h3>School management</h3>
+                            <p>Keep students, teachers and attendance records organised.</p>
+                            <ul>
+                                <li>Attendance</li>
+                                <li>ID cards</li>
+                                <li>Excel export</li>
+                            </ul><a class="btn btn-hot btn-sm" href="https://wa.me/923132589676?text=Hi%20Fazal%2C%20I%20am%20interested%20in%20a%20School%20management%20design.%20I%20would%20like%20these%20features%3A%20Attendance%2C%20ID%20cards%2C%20Excel%20export.%20Please%20share%20the%20price%20and%20time%20needed."
+                                target="_blank" rel="noopener"><span>Ask on WhatsApp</span></a></div>
+                    </article>
+                    <article class="ty" data-g="system"><img src="images/g7.jpg" alt="Turtle Beach Huts booking website poster" loading="lazy">
+                        <div>
+                            <h3>Booking website</h3>
+                            <p>Let customers choose a date and book online.</p>
+                            <ul>
+                                <li>Packages</li>
+                                <li>Booking form</li>
+                                <li>Admin page</li>
+                            </ul><a class="btn btn-hot btn-sm" href="https://wa.me/923132589676?text=Hi%20Fazal%2C%20I%20am%20interested%20in%20a%20Booking%20website%20design.%20I%20would%20like%20these%20features%3A%20Packages%2C%20Booking%20form%2C%20Admin%20page.%20Please%20share%20the%20price%20and%20time%20needed."
+                                target="_blank" rel="noopener"><span>Ask on WhatsApp</span></a></div>
+                    </article>
+                    <article class="ty" data-g="web"><img src="images/clinic.svg" alt="Sample design of a clinic website" loading="lazy">
+                        <div>
+                            <h3>Clinic website</h3>
+                            <p>Present doctors and treatments and receive appointment requests.</p>
+                            <ul>
+                                <li>Doctor profile</li>
+                                <li>Gallery</li>
+                                <li>Appointments</li>
+                            </ul><a class="btn btn-hot btn-sm" href="https://wa.me/923132589676?text=Hi%20Fazal%2C%20I%20am%20interested%20in%20a%20Clinic%20website%20design.%20I%20would%20like%20these%20features%3A%20Doctor%20profile%2C%20Gallery%2C%20Appointments.%20Please%20share%20the%20price%20and%20time%20needed."
+                                target="_blank" rel="noopener"><span>Ask on WhatsApp</span></a></div>
+                    </article>
+                    <article class="ty" data-g="system"><img src="images/hr.svg" alt="Sample design of a hr dashboard" loading="lazy">
+                        <div>
+                            <h3>HR dashboard</h3>
+                            <p>Track employees, leave and payslips.</p>
+                            <ul>
+                                <li>Employees</li>
+                                <li>Leave</li>
+                                <li>Payslips</li>
+                            </ul><a class="btn btn-hot btn-sm" href="https://wa.me/923132589676?text=Hi%20Fazal%2C%20I%20am%20interested%20in%20a%20HR%20dashboard%20design.%20I%20would%20like%20these%20features%3A%20Employees%2C%20Leave%2C%20Payslips.%20Please%20share%20the%20price%20and%20time%20needed."
+                                target="_blank" rel="noopener"><span>Ask on WhatsApp</span></a></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="cta">
+            <div class="wrap">
+                <p>Have a project in mind?</p>
+                <h2>0313-2589676</h2><a class="btn btn-hot" href="https://wa.me/923132589676?text=Hi%20Fazal%2C%20I%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener"><span>Message on WhatsApp</span></a></div>
+        </section>
+        <section class="sec" id="reviews">
+            <div class="wrap">
+                <h2 class="rv">Client ratings</h2>
+                <p id="avg">Be the first to rate our work.</p>
+                <div class="revs" id="revs"></div>
+                <form class="rform" id="rform"><input id="rName" placeholder="Your name" maxlength="50" required aria-label="Your name">
+                    <input type="email" id="rEmail" placeholder="Your email (not shown publicly)" maxlength="100" required aria-label="Your email">
+                    <select id="rStars" aria-label="Rating"><option value="5">★★★★★</option><option value="4">★★★★</option><option value="3">★★★</option><option value="2">★★</option><option value="1">★</option></select>
+                    <textarea id="rText" placeholder="How was your experience?" maxlength="400" required aria-label="Review"></textarea>
+                    <button class="btn btn-hot" type="submit"><span>Submit rating</span></button>
+                    <p id="rMsg" role="status"></p>
+                </form>
+            </div>
+        </section>
+        <section class="services" id="services">
+            <div class="wrap">
+                <div class="sec-head">
+                    <h2>What I design and build</h2>
+                    <p>Six services from one designer. Hire me for a single piece or for the whole brand.</p>
+                </div>
+                <ul class="svc-list">
+                    <li class="svc">
+                        <span class="ico" style="--g1:#0A3CE6;--g2:#4B7BFF"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg></span>
+                        <h3>Web design and development</h3>
+                        <p>Modern, responsive websites that load fast and work on every screen.<span class="deliv">Landing pages, business sites, portfolios</span></p>
+                    </li>
+                    <li class="svc">
+                        <span class="ico" style="--g1:#E5177B;--g2:#FF5DA6"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/></svg></span>
+                        <h3>Graphic design</h3>
+                        <p>Stunning visuals that communicate your brand at a glance.<span class="deliv">Posters, banners, ads, flyers</span></p>
+                    </li>
+                    <li class="svc">
+                        <span class="ico" style="--g1:#FF8A00;--g2:#FFB000"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 9h16M9 9v12"/></svg></span>
+                        <h3>UI/UX design</h3>
+                        <p>User-centred interfaces designed around how your customers actually move through them.<span class="deliv">Wireframes, prototypes, UI kits</span></p>
+                    </li>
+                    <li class="svc">
+                        <span class="ico" style="--g1:#3C9D1F;--g2:#7BC41E"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6-4.5-4.2 6.1-.7z"/></svg></span>
+                        <h3>Brand identity design</h3>
+                        <p>A strong, memorable identity: logo, colours and type that hold together everywhere.<span class="deliv">Logo system, colour and type, brand guidelines</span></p>
+                    </li>
+                    <li class="svc">
+                        <span class="ico" style="--g1:#7B2FF2;--g2:#B45CFF"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg></span>
+                        <h3>Social media creative design</h3>
+                        <p>Eye-catching designs that give your posts a consistent look and boost engagement.<span class="deliv">Post templates, story sets, campaign visuals</span></p>
+                    </li>
+                    <li class="svc">
+                        <span class="ico" style="--g1:#F5A800;--g2:#FFCB2B"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg></span>
+                        <h3>Logo and marketing materials</h3>
+                        <p>Professional designs for the things customers hold in their hands.<span class="deliv">Logos, business cards, brochures, packaging</span></p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <section class="sec" id="why" style="padding-bottom:clamp(30px,5vw,60px)">
+            <div class="wrap">
+                <div class="sec-head">
+                    <h2>Why work with BrandCraft</h2>
+                    <p>Four things you get on every project, big or small.</p>
+                </div>
+                <ul class="why-grid">
+                    <li style="--c:#FFD21F"><span class="wi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg></span>
+                        <h3>Creative ideas</h3>
+                        <p>Your idea turned into a design that stands out.</p>
+                    </li>
+                    <li style="--c:#FF7AB8"><span class="wi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/></svg></span>
+                        <h3>Modern design</h3>
+                        <p>Clean, unique and professional on every screen.</p>
+                    </li>
+                    <li style="--c:#8FB0FF"><span class="wi"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></span>
+                        <h3>Brand impact</h3>
+                        <p>Visuals that make people remember your name.</p>
+                    </li>
+                    <li style="--c:#9BE070"><span class="wi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-8M12 20V5M19 20v-9"/></svg></span>
+                        <h3>Result driven</h3>
+                        <p>Designs built to bring you real customers.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <section class="sec" id="packages">
+            <div class="wrap">
+                <div class="sec-head">
+                    <h2>Packages, from a logo to a full brand</h2>
+                    <p>Pick a starting point. Every project is quoted around your business, so message me for the price.</p>
+                </div>
+                <div class="pkg-grid">
+                    <article class="pkg">
+                        <h3>Starter</h3>
+                        <p class="for">For new businesses that need a logo and a clean start.</p>
+                        <ul>
+                            <li>3 logo concepts</li>
+                            <li>2 rounds of revisions</li>
+                            <li>Colour palette and font pairing</li>
+                            <li>Files for print and web</li>
+                        </ul>
+                        <a class="btn btn-ghost" href="https://wa.me/923132589676?text=Hi%20Fazal%2C%20I%27d%20like%20a%20quote%20for%20the%20Starter%20package." target="_blank" rel="noopener"><span>Ask for a quote</span></a>
+                    </article>
+                    <article class="pkg">
+                        <h3>Growth</h3>
+                        <p class="for">For businesses that want to look consistent online and in print.</p>
+                        <ul>
+                            <li>Everything in Starter</li>
+                            <li>Brand guidelines (PDF)</li>
+                            <li>10 social media templates</li>
+                            <li>Business card and letterhead</li>
+                        </ul>
+                        <a class="btn btn-ghost" href="https://wa.me/923132589676?text=Hi%20Fazal%2C%20I%27d%20like%20a%20quote%20for%20the%20Growth%20package." target="_blank" rel="noopener"><span>Ask for a quote</span></a>
+                    </article>
+                    <article class="pkg pkg-premium">
+                        <span class="badge">Most complete</span>
+                        <h3>Premium</h3>
+                        <p class="for">A complete brand and website, designed together from day one.</p>
+                        <ul>
+                            <li>Everything in Growth</li>
+                            <li>Website design and development</li>
+                            <li>UI kit and mobile layouts</li>
+                            <li>Launch graphics for social media</li>
+                            <li>Support after handover</li>
+                        </ul>
+                        <a class="btn btn-hot" href="https://wa.me/923132589676?text=Hi%20Fazal%2C%20I%27d%20like%20a%20quote%20for%20the%20Premium%20package." target="_blank" rel="noopener"><span>Ask for a quote</span></a>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="sec" id="process" style="padding-top:clamp(40px,6vw,72px)">
+            <div class="wrap">
+                <div class="sec-head">
+                    <h2>How a project runs</h2>
+                    <p>Four steps, and you see progress at every one.</p>
+                </div>
+                <ol class="steps">
+                    <li><span class="n"><b>1</b></span>
+                        <h3>Discover</h3>
+                        <p>A short call about your business, your customers and the brands you compete with.</p>
+                    </li>
+                    <li><span class="n"><b>2</b></span>
+                        <h3>Concept</h3>
+                        <p>Mood boards and first directions, so we agree on the look before details.</p>
+                    </li>
+                    <li><span class="n"><b>3</b></span>
+                        <h3>Refine</h3>
+                        <p>You give feedback, I polish the chosen direction until it's right.</p>
+                    </li>
+                    <li><span class="n"><b>4</b></span>
+                        <h3>Deliver</h3>
+                        <p>Final files, guidelines and help launching, ready for print and screens.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+        <section class="sec" id="palette" style="padding-top:clamp(30px,5vw,60px)">
+            <div class="wrap">
+                <div class="sec-head">
+                    <h2>The BrandCraft palette</h2>
+                    <p>The colours behind the logo and posters. Tap a swatch to copy its code.</p>
+                </div>
+                <ul class="pal">
+                    <li><button class="sw" type="button" data-hex="#E5177B" style="--c:#E5177B;--t:#fff"><span><b>Hot pink</b>#E5177B<em>Tap to copy</em></span></button></li>
+                    <li><button class="sw" type="button" data-hex="#FFD21F" style="--c:#FFD21F;--t:#0B1233"><span><b>Sunshine yellow</b>#FFD21F<em>Tap to copy</em></span></button></li>
+                    <li><button class="sw" type="button" data-hex="#0A3CE6" style="--c:#0A3CE6;--t:#fff"><span><b>Royal blue</b>#0A3CE6<em>Tap to copy</em></span></button></li>
+                    <li><button class="sw" type="button" data-hex="#0E8A4B" style="--c:#0E8A4B;--t:#fff"><span><b>Fresh green</b>#0E8A4B<em>Tap to copy</em></span></button></li>
+                    <li><button class="sw" type="button" data-hex="#060B2E" style="--c:#060B2E;--t:#fff"><span><b>Midnight</b>#060B2E<em>Tap to copy</em></span></button></li>
+                </ul>
+            </div>
+        </section>
+        <section class="sec" id="share" style="padding-top:clamp(30px,5vw,60px)">
+            <div class="wrap">
+                <div class="sec-head">
+                    <h2>Share and save</h2>
+                    <p>Drop in your logo, photos or any file, and jot down notes about your project. Everything is kept in your own browser, so it is still here when you come back.</p>
+                </div>
+                <div class="share-grid">
+                    <div class="scard" style="--c:#E5177B">
+                        <h3>Drop your files</h3>
+                        <p>Drag files onto the box, or tap it to choose. Up to 50 MB each.</p>
+                        <label class="drop" id="drop">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>
           <b>Drag and drop files here</b>
           <span>or tap to browse</span>
           <input type="file" id="fileIn" multiple aria-label="Choose files to add">
         </label>
-        <p class="smsg" id="fileMsg" role="status" aria-live="polite"></p>
-        <ul class="flist" id="fileList"></ul>
-      </div>
-
-      <div class="scard" style="--c:#FFD21F">
-        <h3>Write and save a note</h3>
-        <p>Type anything, then press Save. Your notes stay on this device.</p>
-        <div class="nform">
-          <label>Title (optional)<input type="text" id="noteTitle" maxlength="80" placeholder="e.g. Logo ideas"></label>
-          <label>Your note<textarea id="noteText" placeholder="Write here. Your draft is kept automatically."></textarea></label>
-          <div class="row">
-            <button class="btn btn-hot" type="button" id="noteSave"><span>Save note</span></button>
-            <button class="btn btn-ghost btn-sm" type="button" id="noteClear"><span>Clear</span></button>
-          </div>
+                        <p class="smsg" id="fileMsg" role="status" aria-live="polite"></p>
+                        <ul class="flist" id="fileList"></ul>
+                    </div>
+                    <div class="scard" style="--c:#FFD21F">
+                        <h3>Write and save a note</h3>
+                        <p>Type anything, then press Save. Your notes stay on this device.</p>
+                        <div class="nform">
+                            <label>Title (optional)<input type="text" id="noteTitle" maxlength="80" placeholder="e.g. Logo ideas"></label>
+                            <label>Your note<textarea id="noteText" placeholder="Write here. Your draft is kept automatically."></textarea></label>
+                            <div class="row">
+                                <button class="btn btn-hot" type="button" id="noteSave"><span>Save note</span></button>
+                                <button class="btn btn-ghost btn-sm" type="button" id="noteClear"><span>Clear</span></button>
+                            </div>
+                        </div>
+                        <p class="smsg" id="noteMsg" role="status" aria-live="polite"></p>
+                        <ul class="nlist" id="noteList"></ul>
+                    </div>
+                </div>
+                <p class="keep">Want me to have a file? Send it to me on <a href="https://wa.me/923132589676?text=Hi%20Fazal%2C%20I%27d%20like%20to%20send%20you%20my%20files." target="_blank" rel="noopener">WhatsApp</a>.</p>
+            </div>
+        </section>
+        <section class="sec" id="faq" style="padding-top:clamp(30px,5vw,60px)">
+            <div class="wrap">
+                <div class="sec-head">
+                    <h2>Questions before you hire</h2>
+                </div>
+                <div class="faq">
+                    <details>
+                        <summary>How much does a project cost?</summary>
+                        <p>Every project is quoted around your business. Message me what you need and I'll reply with a price.</p>
+                    </details>
+                    <details>
+                        <summary>Can I order just one poster or logo?</summary>
+                        <p>Yes. Hire me for a single piece or for the whole brand, whichever you need.</p>
+                    </details>
+                    <details>
+                        <summary>What do I need to send you?</summary>
+                        <p>Your business name, what you sell, your logo and colours if you have them, and a few designs you like.</p>
+                    </details>
+                    <details>
+                        <summary>Which files will I get?</summary>
+                        <p>Files ready for print and for web, so you can use the design on screens, social media and paper.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+    </main>
+    <div class="band-wrap band-y" aria-hidden="true">
+        <div class="band">
+            <div class="band-track">
+                <div class="band-grp"><span>Let's build something amazing together</span><span>Let's build something amazing together</span><span>Let's build something amazing together</span></div>
+                <div class="band-grp"><span>Let's build something amazing together</span><span>Let's build something amazing together</span><span>Let's build something amazing together</span></div>
+            </div>
         </div>
-        <p class="smsg" id="noteMsg" role="status" aria-live="polite"></p>
-        <ul class="nlist" id="noteList"></ul>
-      </div>
     </div>
-    <p class="keep">Want me to have a file? Send it to me on <a href="https://wa.me/923012292471?text=Hi%20Fazal%2C%20I%27d%20like%20to%20send%20you%20my%20files." target="_blank" rel="noopener">WhatsApp</a>.</p>
-  </div>
-</section>
-
-<section class="sec" id="faq" style="padding-top:clamp(30px,5vw,60px)">
-  <div class="wrap">
-    <div class="sec-head"><h2>Questions before you hire</h2></div>
-    <div class="faq">
-      <details><summary>How much does a project cost?</summary><p>Every project is quoted around your business. Message me what you need and I'll reply with a price.</p></details>
-      <details><summary>Can I order just one poster or logo?</summary><p>Yes. Hire me for a single piece or for the whole brand, whichever you need.</p></details>
-      <details><summary>What do I need to send you?</summary><p>Your business name, what you sell, your logo and colours if you have them, and a few designs you like.</p></details>
-      <details><summary>Which files will I get?</summary><p>Files ready for print and for web, so you can use the design on screens, social media and paper.</p></details>
-    </div>
-  </div>
-</section>
-</main>
-
-<div class="band-wrap band-y" aria-hidden="true"><div class="band"><div class="band-track"><div class="band-grp"><span>Let's build something amazing together</span><span>Let's build something amazing together</span><span>Let's build something amazing together</span></div><div class="band-grp"><span>Let's build something amazing together</span><span>Let's build something amazing together</span><span>Let's build something amazing together</span></div></div></div></div>
-
-<footer class="contact" id="contact">
-  <div class="wrap">
-    <div class="mark" aria-hidden="true">BrandCraft</div>
-    <h2>Let's build something amazing together.</h2>
-    <p class="lede">Tell me about your business and what you need. I'll reply with ideas and a quote.</p>
-    <div class="actions">
-      <a class="btn btn-hot" href="https://wa.me/923012292471?text=Hi%20Fazal%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener"><span>Message on WhatsApp</span></a>
-      <a class="btn btn-line" href="tel:+923012292471"><span>Call 0301-2292471</span></a>
-    </div>
-    <div class="social">
-      <a href="https://www.instagram.com/brandcraft.design" target="_blank" rel="noopener" aria-label="BrandCraft on Instagram" style="--b:linear-gradient(45deg,#FFB000,#E5177B,#7B2FF2)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
-      <a href="https://www.facebook.com/brandcraft.design" target="_blank" rel="noopener" aria-label="BrandCraft on Facebook" style="--b:#1877F2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg></a>
-    </div>
-    <form class="quote" id="quote">
-      <h3>Get a quote in one message</h3>
-      <label>Your name<input type="text" id="qName" autocomplete="name" required></label>
-      <label>What do you need?
+    <footer class="contact" id="contact">
+        <div class="wrap">
+            <div class="mark" aria-hidden="true">BrandCraft</div>
+            <h2>Let's build something amazing together.</h2>
+            <p class="lede">Tell me about your business and what you need. I'll reply with ideas and a quote.</p>
+            <div class="actions">
+                <a class="btn btn-hot" href="https://wa.me/923132589676?text=Hi%20Fazal%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener"><span>Message on WhatsApp</span></a>
+                <a class="btn btn-line" href="tel:+923132589676"><span>Call 0313-2589676</span></a>
+            </div>
+            <div class="social">
+                <a href="https://www.instagram.com/brandcraft.design" target="_blank" rel="noopener" aria-label="BrandCraft on Instagram" style="--b:linear-gradient(45deg,#FFB000,#E5177B,#7B2FF2)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+                <a href="https://www.facebook.com/brandcraft.design" target="_blank" rel="noopener" aria-label="BrandCraft on Facebook" style="--b:#1877F2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg></a>
+            </div>
+            <form class="quote" id="quote">
+                <h3>Get a quote in one message</h3>
+                <label>Your name<input type="text" id="qName" autocomplete="name" required></label>
+                <label>What do you need?
         <select id="qService">
           <option>A website</option><option>A poster or flyer</option><option>A logo</option>
           <option>Full brand identity</option><option>Social media designs</option><option>App or UI design</option>
         </select>
       </label>
-      <label class="full">Tell me about your business<textarea id="qMsg" placeholder="What you sell, who it is for, and any designs you like"></textarea></label>
-      <button class="btn btn-hot" type="submit"><span>Send on WhatsApp</span></button>
-    </form>
-    <dl class="facts">
-      <div><dt>Designer</dt><dd>Fazal UI Rehman</dd></div>
-      <div><dt>Website</dt><dd><a href="https://fazalking.vercel.app" target="_blank" rel="noopener">Fazal King </a></dd></div>
-      <div><dt>Follow /brandcraft.design</dt><dd><a href="https://www.instagram.com/brandcraft.design" target="_blank" rel="noopener">Instagram</a> and <a href="https://www.facebook.com/brandcraft.design" target="_blank" rel="noopener">Facebook</a></dd></div>
-    </dl>
-    <p class="foot">BrandCraft by Fazal. &copy; 2026 BrandCraft by Fazal. Designing brands, creating impact.</p>
-    <nav class="foot-nav" aria-label="Footer"><a href="#landscape">Landscape posters</a><a href="#work">Work</a><a href="#services">Services</a><a href="#packages">Packages</a><a href="#share">Share</a><a href="#faq">Questions</a></nav>
-    <a class="btn btn-line btn-sm top-link" href="#top"><span>Back to top</span></a>
-  </div>
-</footer>
-
-<dialog class="lightbox" id="lightbox" aria-label="BrandCraft poster, full size">
-  <button class="close" type="button" id="lbClose">Close</button>
-  <img alt="BrandCraft by Fazal promotional poster, full size" src="">
-  <div class="lb-bar"><button type="button" id="lbPrev" aria-label="Previous poster">&#8249;</button><span id="lbCap"></span><button type="button" id="lbNext" aria-label="Next poster">&#8250;</button></div>
-</dialog>
-
-<script>
-(function () {
-  var stage = document.getElementById('stage');
-  var knob = document.getElementById('knob');
-  var line = document.getElementById('divLine');
-  var SLANT = 10, MIN = 8, MAX = 92;
-  var p = 50, raf = 0, introDone = false;
-
-  function set(v) {
-    p = Math.max(MIN, Math.min(MAX, v));
-    stage.style.setProperty('--p', p);
-    line.setAttribute('x1', p + SLANT);
-    line.setAttribute('x2', p - SLANT);
-    knob.setAttribute('aria-valuenow', Math.round(p));
-  }
-  function stopIntro() { introDone = true; if (raf) cancelAnimationFrame(raf); }
-  function fromEvent(e) {
-    var r = stage.getBoundingClientRect();
-    set((e.clientX - r.left) / r.width * 100);
-  }
-
-  var dragging = false;
-  stage.addEventListener('pointerdown', function (e) {
-    stopIntro(); dragging = true;
-    try { stage.setPointerCapture(e.pointerId); } catch (err) {}
-    fromEvent(e);
-  });
-  stage.addEventListener('pointermove', function (e) { if (dragging) fromEvent(e); });
-  ['pointerup', 'pointercancel', 'lostpointercapture'].forEach(function (t) {
-    stage.addEventListener(t, function () { dragging = false; });
-  });
-  knob.addEventListener('keydown', function (e) {
-    var step = e.shiftKey ? 15 : 5, used = true;
-    if (e.key === 'ArrowLeft' || e.key === 'ArrowDown') set(p - step);
-    else if (e.key === 'ArrowRight' || e.key === 'ArrowUp') set(p + step);
-    else if (e.key === 'Home') set(MIN);
-    else if (e.key === 'End') set(MAX);
-    else used = false;
-    if (used) { e.preventDefault(); stopIntro(); }
-  });
-
-  // One intro moment: the divider sweeps in from the right, then rests at 50%
-  set(50);
-  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (!reduce) {
-    set(MAX);
-    var start = null, from = MAX, to = 50, dur = 1500;
-    setTimeout(function () {
-      if (introDone) return;
-      function tick(t) {
-        if (introDone) return;
-        if (start === null) start = t;
-        var k = Math.min(1, (t - start) / dur);
-        var eased = 1 - Math.pow(1 - k, 3);
-        set(from + (to - from) * eased);
-        if (k < 1) raf = requestAnimationFrame(tick); else introDone = true;
-      }
-      raf = requestAnimationFrame(tick);
-    }, 500);
-  }
-
-  // Scroll progress
-  var bar = document.getElementById('progress');
-  function prog() {
-    var h = document.documentElement.scrollHeight - window.innerHeight;
-    bar.style.setProperty('--s', h > 0 ? Math.min(1, window.scrollY / h) : 0);
-  }
-  window.addEventListener('scroll', prog, { passive: true });
-  prog();
-
-  // Star switch
-  var sb = document.getElementById('starBtn'), cv = document.getElementById('stars');
-  if (sb && cv) sb.addEventListener('click', function () {
-    var off = cv.style.display !== 'none';
-    cv.style.display = off ? 'none' : '';
-    sb.setAttribute('aria-pressed', off ? 'false' : 'true');
-    sb.style.opacity = off ? '.5' : '';
-  });
-
-  // 3D tilt on poster frames
-  if (window.matchMedia('(hover: hover) and (prefers-reduced-motion: no-preference)').matches) {
-    document.querySelectorAll('.mat').forEach(function (m) {
-      m.addEventListener('pointermove', function (e) {
-        var r = m.getBoundingClientRect();
-        m.style.setProperty('--ry', (((e.clientX - r.left) / r.width - .5) * 10) + 'deg');
-        m.style.setProperty('--rx', (-((e.clientY - r.top) / r.height - .5) * 10) + 'deg');
-      });
-      m.addEventListener('pointerleave', function () { m.style.removeProperty('--rx'); m.style.removeProperty('--ry'); });
-    });
-  }
-
-  // Theme switch
-  var root = document.documentElement;
-  document.getElementById('themeBtn').addEventListener('click', function () {
-    var dark = root.dataset.theme ? root.dataset.theme === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
-    root.dataset.theme = dark ? 'light' : 'dark';
-  });
-
-  // Copy palette codes
-  document.querySelectorAll('.sw').forEach(function (b) {
-    b.addEventListener('click', function () {
-      var l = b.querySelector('em'), old = l.textContent;
-      if (navigator.clipboard) navigator.clipboard.writeText(b.dataset.hex).catch(function () {});
-      l.textContent = 'Copied';
-      setTimeout(function () { l.textContent = old; }, 1400);
-    });
-  });
-
-  // Cursor glow in the hero
-  var hero = document.querySelector('.hero');
-  if (hero && window.matchMedia('(hover: hover)').matches) {
-    hero.addEventListener('pointermove', function (e) {
-      var r = hero.getBoundingClientRect();
-      hero.style.setProperty('--mx', (e.clientX - r.left) + 'px');
-      hero.style.setProperty('--my', (e.clientY - r.top) + 'px');
-    });
-  }
-
-  // Colour stars behind the page: they drift, move away from the mouse, leave a trail, and burst on click
-  (function () {
-    var c = document.getElementById('stars');
-    if (!c || !c.getContext) return;
-    var x = c.getContext('2d'), W = 0, H = 0, stars = [], sparks = [], mx = -999, my = -999, lx = -999, ly = -999;
-    var cols = ['#E5177B', '#FFD21F', '#0A3CE6', '#0E8A4B', '#FF5CAA'];
-    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    function pick() { return cols[Math.random() * cols.length | 0]; }
-    function make() {
-      return { x: Math.random() * W, y: Math.random() * H, r: 5 + Math.random() * 9, a: Math.random() * 6.28,
-        v: (Math.random() - .5) * .012, dx: (Math.random() - .5) * .28, dy: (Math.random() - .5) * .28, c: pick(), o: .35 + Math.random() * .35 };
-    }
-    function size() {
-      var d = Math.min(2, window.devicePixelRatio || 1);
-      W = window.innerWidth; H = window.innerHeight;
-      c.width = W * d; c.height = H * d; x.setTransform(d, 0, 0, d, 0, 0);
-      var n = Math.max(24, Math.min(70, Math.round(W * H / 22000)));
-      while (stars.length < n) stars.push(make());
-      stars.length = n;
-      if (reduce) draw();
-    }
-    function star(px, py, r, rot) {
-      x.beginPath();
-      for (var i = 0; i < 10; i++) {
-        var rr = i % 2 ? r * .45 : r, t = rot + i * Math.PI / 5 - Math.PI / 2;
-        x.lineTo(px + Math.cos(t) * rr, py + Math.sin(t) * rr);
-      }
-      x.closePath(); x.fill();
-    }
-    function burst(px, py, n) {
-      for (var i = 0; i < n && sparks.length < 160; i++) {
-        var t = Math.random() * 6.28, sp = .6 + Math.random() * 2.2;
-        sparks.push({ x: px, y: py, vx: Math.cos(t) * sp, vy: Math.sin(t) * sp, r: 3 + Math.random() * 6, a: t, life: 1, c: pick() });
-      }
-    }
-    function draw() {
-      x.clearRect(0, 0, W, H);
-      stars.forEach(function (s) {
-        var near = 0;
-        if (!reduce) {
-          s.x += s.dx; s.y += s.dy; s.a += s.v;
-          var ox = s.x - mx, oy = s.y - my, d = Math.sqrt(ox * ox + oy * oy);
-          if (d < 150 && d > 0) { near = (150 - d) / 150; s.x += ox / d * near * 5; s.y += oy / d * near * 5; }
-          if (s.x < -20) s.x = W + 20; else if (s.x > W + 20) s.x = -20;
-          if (s.y < -20) s.y = H + 20; else if (s.y > H + 20) s.y = -20;
-        }
-        x.globalAlpha = Math.min(1, s.o + near * .5); x.fillStyle = s.c;
-        star(s.x, s.y, s.r * (1 + near * .7), s.a);
-      });
-      for (var i = sparks.length - 1; i >= 0; i--) {
-        var p = sparks[i];
-        p.x += p.vx; p.y += p.vy; p.vx *= .96; p.vy *= .96; p.a += .06; p.life -= .022;
-        if (p.life <= 0) { sparks.splice(i, 1); continue; }
-        x.globalAlpha = p.life * .9; x.fillStyle = p.c;
-        star(p.x, p.y, p.r * (.5 + p.life * .5), p.a);
-      }
-      x.globalAlpha = 1;
-    }
-    function loop() { if (c.style.display !== 'none') draw(); requestAnimationFrame(loop); }
-    size();
-    window.addEventListener('resize', size);
-    if (!reduce) {
-      window.addEventListener('pointermove', function (e) {
-        mx = e.clientX; my = e.clientY;
-        var dx = mx - lx, dy = my - ly;
-        if (dx * dx + dy * dy > 260) { burst(mx, my, 1); lx = mx; ly = my; }
-      }, { passive: true });
-      window.addEventListener('pointerdown', function (e) { burst(e.clientX, e.clientY, 14); }, { passive: true });
-      document.addEventListener('pointerleave', function () { mx = my = -999; });
-      loop();
-    }
-  })();
-
-  // Movable panda: drag it anywhere, arrow keys nudge it, double-click sends it home
-  (function () {
-    var hi = document.getElementById('hi'), slot = document.getElementById('hiSlot'), pd = document.getElementById('panda');
-    if (!hi || !slot || !pd) return;
-    var ox = 0, oy = 0, sx = 0, sy = 0, down = false, moved = false;
-    function clamp() {
-      var r = hi.getBoundingClientRect();
-      hi.style.left = Math.max(8, Math.min(window.innerWidth - r.width - 8, r.left)) + 'px';
-      hi.style.top = Math.max(8, Math.min(window.innerHeight - r.height - 8, r.top)) + 'px';
-    }
-    function detach() {
-      if (hi.classList.contains('moved')) return;
-      var r = hi.getBoundingClientRect();
-      slot.style.height = r.height + 'px';
-      document.body.appendChild(hi);
-      hi.classList.add('moved');
-      hi.style.left = r.left + 'px'; hi.style.top = r.top + 'px';
-    }
-    pd.addEventListener('pointerdown', function (e) {
-      var r = hi.getBoundingClientRect();
-      down = true; moved = false; sx = e.clientX; sy = e.clientY; ox = e.clientX - r.left; oy = e.clientY - r.top;
-    });
-    window.addEventListener('pointermove', function (e) {
-      if (!down) return;
-      if (!moved && Math.abs(e.clientX - sx) + Math.abs(e.clientY - sy) < 5) return;
-      moved = true; detach(); hi.classList.add('grabbing');
-      hi.style.left = (e.clientX - ox) + 'px'; hi.style.top = (e.clientY - oy) + 'px';
-      clamp();
-    });
-    function up() { down = false; hi.classList.remove('grabbing'); }
-    window.addEventListener('pointerup', up);
-    window.addEventListener('pointercancel', up);
-    pd.addEventListener('dblclick', function () {
-      hi.classList.remove('moved', 'grabbing');
-      hi.style.left = hi.style.top = '';
-      slot.appendChild(hi); slot.style.height = '';
-    });
-    pd.addEventListener('keydown', function (e) {
-      var d = { ArrowLeft: [-24, 0], ArrowRight: [24, 0], ArrowUp: [0, -24], ArrowDown: [0, 24] }[e.key];
-      if (!d) return;
-      e.preventDefault(); detach();
-      var r = hi.getBoundingClientRect();
-      hi.style.left = (r.left + d[0]) + 'px'; hi.style.top = (r.top + d[1]) + 'px';
-      clamp();
-    });
-    window.addEventListener('resize', function () { if (hi.classList.contains('moved')) clamp(); });
-    // Clicking the panda (without dragging) changes what it says
-    var bub = hi.querySelector('.bubble'), say = ["Hi, I'm Fazal! ", 'Need a poster? ', "Let's build your brand! ", 'Drag me around! '], k = 0;
-    pd.addEventListener('click', function () {
-      if (moved) return;
-      k = (k + 1) % say.length;
-      bub.firstChild.nodeValue = say[k];
-    });
-  })();
-
-  // Quote form opens WhatsApp with the message filled in
-  var qf = document.getElementById('quote');
-  if (qf) qf.addEventListener('submit', function (e) {
-    e.preventDefault();
-    var msg = 'Hi Fazal, I am ' + document.getElementById('qName').value.trim() +
-      '. I need ' + document.getElementById('qService').value.toLowerCase() + '.' +
-      (document.getElementById('qMsg').value.trim() ? ' About my business: ' + document.getElementById('qMsg').value.trim() : '') +
-      ' Can you send a quote?';
-    window.open('https://wa.me/923012292471?text=' + encodeURIComponent(msg), '_blank', 'noopener');
-  });
-
-  // Poster gallery lightbox: open any poster, then browse the rest
-  var dlg = document.getElementById('lightbox');
-  var items = [].slice.call(document.querySelectorAll('[data-open]'));
-  var cur = 0;
-  function show(i) {
-    cur = (i + items.length) % items.length;
-    var b = items[cur], im = b.querySelector('img'), big = dlg.querySelector('img');
-    big.src = im.src; big.alt = im.alt;
-    document.getElementById('lbCap').textContent = (b.dataset.title || '') + ' (' + (cur + 1) + ' of ' + items.length + ')';
-  }
-  if (dlg && typeof dlg.showModal === 'function') {
-    items.forEach(function (b, i) {
-      b.addEventListener('click', function () { show(i); dlg.showModal(); });
-    });
-    document.getElementById('lbPrev').addEventListener('click', function () { show(cur - 1); });
-    document.getElementById('lbNext').addEventListener('click', function () { show(cur + 1); });
-    dlg.addEventListener('keydown', function (e) {
-      if (e.key === 'ArrowLeft') show(cur - 1);
-      else if (e.key === 'ArrowRight') show(cur + 1);
-    });
-    document.getElementById('lbClose').addEventListener('click', function () { dlg.close(); });
-    dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
-  }
-})();
-</script>
-
-<script>
-/* Share files + saved notes. Files go in IndexedDB, notes in localStorage; both stay in this browser only. */
-(function () {
-  var MAX = 50 * 1024 * 1024;
-  var drop = document.getElementById('drop');
-  if (!drop) return;
-  var fileIn = document.getElementById('fileIn'), fileList = document.getElementById('fileList'), fileMsg = document.getElementById('fileMsg');
-  var tTitle = document.getElementById('noteTitle'), tText = document.getElementById('noteText'), noteList = document.getElementById('noteList'), noteMsg = document.getElementById('noteMsg');
-  var dbp = null;
-
-  function say(el, text, err) { el.textContent = text; el.className = 'smsg' + (err ? ' err' : ''); }
-  function size(n) {
-    if (n < 1024) return n + ' B';
-    if (n < 1048576) return (n / 1024).toFixed(1) + ' KB';
-    return (n / 1048576).toFixed(1) + ' MB';
-  }
-  function when(t) { try { return new Date(t).toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' }); } catch (e) { return ''; } }
-  function btn(label, cls, fn) {
-    var b = document.createElement('button');
-    b.type = 'button'; b.className = 'mbtn' + (cls ? ' ' + cls : ''); b.textContent = label;
-    b.addEventListener('click', fn); return b;
-  }
-  function emptyLi(text) { var li = document.createElement('li'); li.className = 'empty'; li.textContent = text; return li; }
-
-  /* ---------- Files (IndexedDB) ---------- */
-  function openDb() {
-    if (dbp) return dbp;
-    dbp = new Promise(function (res, rej) {
-      if (!window.indexedDB) { rej(new Error('no idb')); return; }
-      var r = indexedDB.open('brandcraft-share', 1);
-      r.onupgradeneeded = function () { r.result.createObjectStore('files', { keyPath: 'id' }); };
-      r.onsuccess = function () { res(r.result); };
-      r.onerror = function () { rej(r.error); };
-    });
-    return dbp;
-  }
-  function store(mode, fn) {
-    return openDb().then(function (db) {
-      return new Promise(function (res, rej) {
-        var t = db.transaction('files', mode), s = t.objectStore('files'), out = fn(s);
-        t.oncomplete = function () { res(out && out.result); };
-        t.onerror = t.onabort = function () { rej(t.error); };
-      });
-    });
-  }
-  function listFiles() { return store('readonly', function (s) { return s.getAll(); }); }
-
-  function renderFiles() {
-    listFiles().then(function (files) {
-      files.sort(function (a, b) { return b.added - a.added; });
-      fileList.textContent = '';
-      if (!files.length) { fileList.appendChild(emptyLi('No files yet.')); return; }
-      files.forEach(function (f) {
-        var li = document.createElement('li'); li.className = 'item';
-        var nm = document.createElement('div'); nm.className = 'nm';
-        nm.appendChild(document.createTextNode(f.name));
-        var sm = document.createElement('small'); sm.textContent = size(f.size) + ' \u00B7 ' + when(f.added);
-        nm.appendChild(sm);
-        var acts = document.createElement('div'); acts.className = 'acts';
-        acts.appendChild(btn('Download', '', function () {
-          var url = URL.createObjectURL(f.blob), a = document.createElement('a');
-          a.href = url; a.download = f.name; document.body.appendChild(a); a.click(); a.remove();
-          setTimeout(function () { URL.revokeObjectURL(url); }, 4000);
-        }));
-        acts.appendChild(btn('Delete', 'del', function () {
-          store('readwrite', function (s) { return s.delete(f.id); }).then(function () { say(fileMsg, 'Deleted ' + f.name + '.'); renderFiles(); });
-        }));
-        li.appendChild(nm); li.appendChild(acts); fileList.appendChild(li);
-      });
-    }).catch(function () {
-      fileList.textContent = '';
-      say(fileMsg, 'Saving files is not available in this browser (private mode can block it).', true);
-    });
-  }
-
-  function addFiles(list) {
-    var files = Array.prototype.slice.call(list || []);
-    if (!files.length) return;
-    var ok = 0, big = 0;
-    var jobs = files.map(function (f) {
-      if (f.size > MAX) { big++; return Promise.resolve(); }
-      var rec = { id: Date.now() + '-' + Math.random().toString(36).slice(2, 8), name: f.name, size: f.size, type: f.type, added: Date.now(), blob: f };
-      return store('readwrite', function (s) { return s.put(rec); }).then(function () { ok++; });
-    });
-    Promise.all(jobs).then(function () {
-      var m = ok ? 'Added ' + ok + (ok === 1 ? ' file.' : ' files.') : '';
-      if (big) m += (m ? ' ' : '') + big + (big === 1 ? ' file was' : ' files were') + ' over 50 MB and skipped.';
-      say(fileMsg, m, !ok && big > 0);
-      renderFiles();
-    }).catch(function () {
-      say(fileMsg, 'Could not save the files. Your browser may be out of space or blocking storage.', true);
-    });
-  }
-
-  ['dragenter', 'dragover'].forEach(function (ev) {
-    drop.addEventListener(ev, function (e) { e.preventDefault(); drop.classList.add('over'); });
-  });
-  ['dragleave', 'drop'].forEach(function (ev) {
-    drop.addEventListener(ev, function (e) { e.preventDefault(); drop.classList.remove('over'); });
-  });
-  drop.addEventListener('drop', function (e) { addFiles(e.dataTransfer && e.dataTransfer.files); });
-  fileIn.addEventListener('change', function () { addFiles(fileIn.files); fileIn.value = ''; });
-  /* A file dropped just outside the box should not make the browser open it and leave the page */
-  window.addEventListener('dragover', function (e) { if (e.dataTransfer && Array.prototype.indexOf.call(e.dataTransfer.types || [], 'Files') > -1) e.preventDefault(); });
-  window.addEventListener('drop', function (e) { if (e.dataTransfer && Array.prototype.indexOf.call(e.dataTransfer.types || [], 'Files') > -1) e.preventDefault(); });
-
-  /* ---------- Notes (localStorage) ---------- */
-  var NK = 'brandcraft-notes', DK = 'brandcraft-draft', editing = null;
-  function loadNotes() { try { return JSON.parse(localStorage.getItem(NK)) || []; } catch (e) { return []; } }
-  function saveNotes(n) { try { localStorage.setItem(NK, JSON.stringify(n)); return true; } catch (e) { return false; } }
-
-  function renderNotes() {
-    var notes = loadNotes();
-    noteList.textContent = '';
-    if (!notes.length) { noteList.appendChild(emptyLi('No saved notes yet.')); return; }
-    notes.sort(function (a, b) { return b.t - a.t; });
-    notes.forEach(function (n) {
-      var li = document.createElement('li'); li.className = 'item';
-      var nt = document.createElement('div'); nt.className = 'nt';
-      var b = document.createElement('b'); b.textContent = n.title || 'Untitled note';
-      var p = document.createElement('p'); p.textContent = n.text;
-      var sm = document.createElement('small'); sm.textContent = when(n.t);
-      nt.appendChild(b); nt.appendChild(p); nt.appendChild(sm);
-      var acts = document.createElement('div'); acts.className = 'acts';
-      acts.appendChild(btn('Edit', '', function () {
-        tTitle.value = n.title || ''; tText.value = n.text; editing = n.id;
-        say(noteMsg, 'Editing. Press Save note to update it.'); tText.focus();
-      }));
-      acts.appendChild(btn('Copy', '', function () {
-        if (navigator.clipboard) navigator.clipboard.writeText(n.text).then(function () { say(noteMsg, 'Copied.'); }, function () { say(noteMsg, 'Could not copy.', true); });
-      }));
-      acts.appendChild(btn('Delete', 'del', function () {
-        saveNotes(loadNotes().filter(function (x) { return x.id !== n.id; }));
-        if (editing === n.id) editing = null;
-        say(noteMsg, 'Note deleted.'); renderNotes();
-      }));
-      li.appendChild(nt); li.appendChild(acts); noteList.appendChild(li);
-    });
-  }
-
-  document.getElementById('noteSave').addEventListener('click', function () {
-    var text = tText.value.trim(), title = tTitle.value.trim();
-    if (!text) { say(noteMsg, 'Write something first.', true); tText.focus(); return; }
-    var notes = loadNotes(), i;
-    if (editing && (i = notes.findIndex(function (x) { return x.id === editing; })) > -1) {
-      notes[i].title = title; notes[i].text = text; notes[i].t = Date.now();
-    } else {
-      notes.push({ id: Date.now() + '-' + Math.random().toString(36).slice(2, 6), title: title, text: text, t: Date.now() });
-    }
-    if (!saveNotes(notes)) { say(noteMsg, 'Could not save. Your browser may be blocking storage.', true); return; }
-    editing = null; tTitle.value = ''; tText.value = '';
-    try { localStorage.removeItem(DK); } catch (e) {}
-    say(noteMsg, 'Saved.'); renderNotes();
-  });
-  document.getElementById('noteClear').addEventListener('click', function () {
-    tTitle.value = ''; tText.value = ''; editing = null;
-    try { localStorage.removeItem(DK); } catch (e) {}
-    say(noteMsg, '');
-  });
-
-  /* Keep the unsaved draft so a refresh does not lose it */
-  try {
-    var d = JSON.parse(localStorage.getItem(DK) || 'null');
-    if (d) { tTitle.value = d.title || ''; tText.value = d.text || ''; }
-  } catch (e) {}
-  function keepDraft() {
-    try { localStorage.setItem(DK, JSON.stringify({ title: tTitle.value, text: tText.value })); } catch (e) {}
-  }
-  tTitle.addEventListener('input', keepDraft); tText.addEventListener('input', keepDraft);
-
-  renderFiles(); renderNotes();
-})();
-</script>
+                <label>Your phone<input type="tel" id="qPhone" autocomplete="tel"></label>
+                <label>Budget<input type="text" id="qBudget"></label>
+                <label class="full">Tell me about your project<textarea id="qMsg" placeholder="What you sell, who it is for, and any designs you like"></textarea></label>
+                <button class="btn btn-hot" type="submit"><span>Send on WhatsApp</span></button>
+            </form>
+            <dl class="facts">
+                <div><dt>Designer</dt>
+                    <dd>Fazal Ul Rehman</dd>
+                </div>
+                <div><dt>Website</dt>
+                    <dd><a href="https://fazalking.vercel.app" target="_blank" rel="noopener">Fazal King </a></dd>
+                </div>
+                <div><dt>Follow /brandcraft.design</dt>
+                    <dd><a href="https://www.instagram.com/brandcraft.design" target="_blank" rel="noopener">Instagram</a> and <a href="https://www.facebook.com/brandcraft.design" target="_blank" rel="noopener">Facebook</a></dd>
+                </div>
+            </dl>
+            <p class="foot">BrandCraft by Fazal. &copy; 2026 BrandCraft by Fazal. Designing brands, creating impact.</p>
+            <nav class="foot-nav" aria-label="Footer"><a href="#landscape">Landscape posters</a><a href="#work">Work</a><a href="#services">Services</a><a href="#packages">Packages</a><a href="#share">Share</a><a href="#faq">Questions</a></nav>
+            <a class="btn btn-line btn-sm top-link" href="#top"><span>Back to top</span></a>
+        </div>
+    </footer>
+    <dialog class="lightbox" id="lightbox" aria-label="BrandCraft poster, full size">
+        <button class="close" type="button" id="lbClose">Close</button>
+        <img alt="BrandCraft by Fazal promotional poster, full size" src="">
+        <div class="lb-bar"><button type="button" id="lbPrev" aria-label="Previous poster">&#8249;</button><span id="lbCap"></span><button type="button" id="lbNext" aria-label="Next poster">&#8250;</button></div>
+    </dialog>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/DrawSVGPlugin.min.js"></script>
+    <a class="fab" href="https://wa.me/923132589676" target="_blank" rel="noopener" aria-label="Chat with Fazal on WhatsApp"><svg class="" viewBox="0 -4 82 66" aria-hidden="true"><path fill="#2F6BFF" d="M2 4H14V52H2Z M14 27 34 4H49L26 31Z M20 33 49 52H34L14 40Z"/><path fill="#fff" d="M54 4H80V15H66V23H77V33H66V52H54Z"/><path class="slash" stroke="#E5177B" stroke-width="3" fill="none" stroke-linecap="round" d="M0 57 63 1"/></svg></a>
+    <script src="script.js"></script>
+    <script type="module" src="firebase.js"></script>
+    <nav class="mbar" aria-label="Quick actions"><a href="#gallery">Gallery</a><a href="#types">Projects</a><a href="tel:+923132589676">Call</a><a class="wa" href="https://wa.me/923132589676" target="_blank" rel="noopener">WhatsApp</a></nav>
 </body>
+
 </html>
